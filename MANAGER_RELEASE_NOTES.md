@@ -1,4 +1,4 @@
-# StereoShutter Manager 0.1.130
+# StereoShutter Manager 0.1.134
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
@@ -7,7 +7,14 @@ stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter P
 Its complete ZIP includes Public StereoShutter RC20 (0.18.111.220) and the updated ES/EN manuals.
 The separate standalone bundle remains 0.18.111.209, including Player and Photos.
 
-## What changed in 0.1.130
+## What changed in 0.1.134
+
+- The tutorial guides you from choosing a game to selecting your screen or headset. The pictures help you identify your equipment, and you can go back without losing your game selection.
+- If you use NVIDIA or Samsung glasses, the guide shows you which USB emitter or adapter to connect and when you need to synchronize your glasses.
+- You can save the 3D output for one game or use it by default for compatible games. Each game keeps its custom output.
+- In Glasses → System checks, you can see NVIDIA’s recommended settings separately from the hardware information Windows detects.
+
+## Previous release: 0.1.130
 
 - Fixed game launching from Ubisoft Connect, including Rayman Origins.
 - Improved detection of Steam and Epic Games Store installations.
