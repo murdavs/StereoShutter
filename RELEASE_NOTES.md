@@ -1,4 +1,8 @@
-# StereoShutter 0.18.111.209 + Manager 0.1.116
+# StereoShutter Standalone 0.18.111.221
+
+The updated RC20 Public presenter is included for games, StereoShutter Player 1.0.4 and StereoShutter Photos 1.0.3. When you undo Surround preparation after a driver failure, retrying preserves a display timing you have recreated. The standalone package is 0.18.111.221. The executable reports RC20 (0.18.111.220).
+
+## Previous release · StereoShutter 0.18.111.209 + Manager 0.1.116
 
 **Start with [StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)**, or choose the [standalone StereoShutter package](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip). This release provides two independent ZIPs; game fixes download separately.
 

@@ -1,13 +1,21 @@
-# StereoShutter Manager 0.1.134
+# StereoShutter Manager 0.1.136
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 Its complete ZIP includes Public StereoShutter RC20 (0.18.111.220) and the updated ES/EN manuals.
-The separate standalone bundle remains 0.18.111.209, including Player and Photos.
+The separate standalone bundle 0.18.111.221 includes the same Public presenter for games, Player and Photos.
 
-## What changed in 0.1.134
+## What changed in 0.1.136
+
+- Glasses now detects compatible three-monitor NVIDIA 3D Vision Surround setups.
+- The Surround guide shows how to arrange your displays and select a compatible refresh rate.
+- You can keep an existing Surround setup and see when LightBoost needs attention.
+- The Manager recognizes the updated StereoShutter editions when configuring DLSS 5.
+- StereoShutter restores monitor positions if they change when entering or leaving 3D Vision mode.
+
+## Previous release: 0.1.134
 
 - The tutorial guides you from choosing a game to selecting your screen or headset. The pictures help you identify your equipment, and you can go back without losing your game selection.
 - If you use NVIDIA or Samsung glasses, the guide shows you which USB emitter or adapter to connect and when you need to synchronize your glasses.
