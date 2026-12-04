@@ -30,13 +30,13 @@
 
 </div>
 
-Discord is optional: both applications download directly from GitHub.
-This release contains **two independent ZIPs**. Choose Manager for the integrated workflow,
-or standalone StereoShutter for manual geo-11 integration, Player and Photos.
+**New here? Start with the Manager.** One download takes you from choosing a game to seeing the first 3D image on your own display. The [illustrated setup guide in English](https://www.stereoshutter.com/guide/) and [guía en español](https://www.stereoshutter.com/es/guide/) show the choices on screen.
 
-Manager includes the reviewed Public **StereoShutter RC20 (0.18.111.220)** and updated manuals.
-Standalone **0.18.111.221** includes the same RC20 Public presenter for games, Player and Photos.
-[Manual ES](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Manual EN](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf)
+**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.221**. Its game executable reports **RC20 (0.18.111.220)**.
+
+**What's new for multi-monitor setups:** StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
+
+[Manual EN](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf) · [Manual ES](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
 
 [🧩 Get started](#get-started-with-manager) · [Applications](#what-each-application-does) · [🕶️ Your display](#your-display-and-glasses) · [🎮 Games](#games-and-fixes) · [☀️ HDR, films and photos](#hdr-films-and-photos) · [📖 Manuals](#manuals-and-help)
 
@@ -47,7 +47,7 @@ Standalone **0.18.111.221** includes the same RC20 Public presenter for games, P
 | Product | What it does |
 |---|---|
 | **StereoShutter Manager** | Finds games, installs and updates compatible fixes, manages backups, configures supported outputs and glasses, and opens Player and Photos. The Manager is free. |
-| **StereoShutter Engine** | Our geometric 3D engine for supported DirectX 9 and DirectX 12 games. It comes inside each game-specific fix. |
+| **StereoShutter Engine** | Renders a separate view for each eye in supported DirectX 9 and DirectX 12 games. The Manager installs the engine version required by the game's fix. |
 | <img src="docs/icons/stereoshutter.png" width="32" alt=""><br>**StereoShutter** | Displays the left and right views and synchronizes supported shutter glasses. It works with current NVIDIA graphics drivers without the discontinued 3D Vision graphics driver. |
 | <img src="docs/icons/player.png" width="32" alt=""> <img src="docs/icons/photos.png" width="32" alt=""><br>**Player and Photos** | Play stereoscopic video and view stereoscopic photos through supported glasses. Included in the standalone ZIP and available through Manager. |
 
@@ -61,16 +61,12 @@ Fixes download separately; neither application ZIP contains your games or a coll
 
 1. **Download and extract** `StereoShutterManager.zip` to a writable folder.
    Run `StereoShutterManager.exe` on Windows 10 or 11, 64-bit.
-2. **Find your game.** Use the detected library, **Add game** for a missing executable,
-   or **Search games** to filter your collection.
-3. **Read the fix’s instructions.** Check the game version, graphics API and prerequisites.
-   Close the game, then install its compatible fix from the details page.
-4. **Choose your display output.** For a geo-11 fix, select StereoShutter when you want
-   its supported shutter-glasses output. Engine fixes offer their own supported outputs.
-5. **Calibrate shutter glasses.** Open **Glasses**, select the hardware and monitor,
-   run the test and save before playing. SBS TVs and Leia SR use different setup routes.
-6. **Play.** Return to the game’s page and launch it. Follow its instructions for depth,
-   convergence and graphics settings.
+2. **Choose a game** in the **3D setup guide**, which opens on first launch. If the game is missing from your library, use **Add game** and select its executable. Close the game before installing its fix and check the author's instructions for your edition.
+3. **Choose the picture of your screen or headset, then the output.** The guide shows which glasses, emitter or adapter your setup needs. Use **Back** to change the equipment while keeping your game selected.
+4. **Check synchronization if you use shutter glasses.** The Manager recognizes a verified factory timing on a certified NVIDIA monitor or a valid saved profile. If synchronization is missing, choose **Synchronize my glasses** and follow the bars on screen.
+5. **Save and play.** Choose **Use for this game only** or **Set as default for all games**. The default applies to compatible games and respects per-game choices. Choose **Start game** when setup is ready.
+
+To revisit the tutorial, open **Library → 3D setup guide**. You can also reach it through **Settings → 3D setup guide → Open tutorial**.
 
 Manager downloads required components when requested. Keep its folder together;
 do not mix files from different application versions.
@@ -125,6 +121,10 @@ should stay faint, not white; do not try to make it disappear completely.
 
 ## Games and fixes
 
+### Our DirectX 9 fixes
+
+Open the game's page in **Library** to see whether its edition has a compatible StereoShutter Engine fix. Each fix specifies its own engine, shaders, controls and supported outputs. The Manager fetches the matching components, shows the author's instructions and credits, and installs them in the game's folder. Public releases are available while signed out.
+
 ### Our DirectX 12 fixes
 
 **StereoShutter Engine** renders a separate geometric perspective for each eye.
@@ -170,9 +170,7 @@ contrast and colour. Use SDR for legacy LightBoost and NVIDIA Surround setups.
 
 ## Free software, independent development
 
-**Manager, StereoShutter, Player and Photos are free.** Our Engine fixes become free
-for everyone after a few days of Beta and Priority early access.
-You always need your own compatible copy of the game.
+**Manager, StereoShutter Public, Player, Photos and public game fixes are free.** You need your own compatible copy of the game. Early-access releases appear in the Manager according to your membership. In supported games with StereoShutter output, Beta and higher can request the experimental DLSS 5 test library through the Discord **Beta Builds** channel. Priority and VIP also have access to 3D video recording. The public download includes stereo viewing and 3D photos.
 
 Community support funds development, tools, hardware and the time needed to test complete games.
 Beta and Priority members can vote on upcoming Engine fixes; membership does not guarantee
@@ -182,6 +180,12 @@ that a particular game will be released on a particular date.
 
 ## Manual installation and updates
 
+| What you want to update | Where to go |
+|---|---|
+| The Manager itself | Open the Manager. It checks in the background. When the update is ready, save your work and choose **Restart and update**. |
+| Installed game fixes | In the Library, choose **Review updates** when updates are listed, or **Update all fixes** to check your installations. You can also update a single game from its page. |
+| Only StereoShutter in one game | With the game closed, open **Library → game → 3D components**, select StereoShutter and choose **Update in this game** when offered. This preserves the game's fix, shaders, saved settings and glasses profile. |
+
 Choose the standalone package to configure StereoShutter manually
 or use Player and Photos independently of Manager.
 
@@ -189,8 +193,9 @@ When updating a game installation, close the game and update **StereoShutter.exe
 from the same download. This release uses `StereoShutter_host.dll` and `StereoShutter_host32.dll` 0.18.32;
 the host DLLs from 0.18.83 are not compatible. Preserve the game’s `StereoShutter.ini` and your calibration.
 
-HAGS is supported in StereoShutter 0.18.111.209. With HAGS on, accept the administrator prompt
-for StereoShutter’s scheduling helper. Follow the guide for NVIDIA settings and glasses setup.
+With Windows hardware-accelerated GPU scheduling (HAGS) enabled, the game's **Graphics card priority (HAGS)** setting controls whether StereoShutter requests administrator permission for its scheduling helper. Keep the setting recommended by the fix unless you need to change it.
+
+**Three certified NVIDIA 3D Vision monitors:** If your Surround group already shows 3D across all three screens, you can play. If you need to set up the group or prepare LightBoost, follow [the Manager walkthrough](https://www.stereoshutter.com/guide/#surround) or [the standalone walkthrough](https://www.stereoshutter.com/guide/#surround-standalone). The current presenter restores desktop positions when it can identify the same monitors after entering or leaving 3D Vision.
 
 [Full standalone installation guide](docs/STEREOSHUTTER_GUIDE.md#quick-start) · [All changes](CHANGELOG.md)
 
@@ -201,13 +206,13 @@ for StereoShutter’s scheduling helper. Follow the guide for NVIDIA settings an
 | StereoShutter | [PDF](docs/StereoShutter_Manual_EN.pdf) | [PDF](docs/StereoShutter_Manual_ES.pdf) |
 | Player | [PDF](docs/StereoShutter_Player_Manual_EN.pdf) | [PDF](docs/StereoShutter_Player_Manual_ES.pdf) |
 | Photos | [PDF](docs/StereoShutter_Photos_Manual_EN.pdf) | [PDF](docs/StereoShutter_Photos_Manual_ES.pdf) |
-| Manager | `docs/USER_GUIDE.md` in its ZIP | Setup and account help are available in the application |
+| Manager setup | [Illustrated guide](https://www.stereoshutter.com/guide/) | [Guía ilustrada](https://www.stereoshutter.com/es/guide/) |
 
 The [detailed technical guide](docs/STEREOSHUTTER_GUIDE.md) retains full setup steps,
 keyboard shortcuts, monitor modes, troubleshooting and standalone tools.
 
 For support, include the game, fix version, GPU, monitor and output mode.
-Use **StereoShutter_Feedback** for diagnostics and review its package before sharing.
+For a game, open **Library → game → Troubleshoot a problem**, follow the recording steps and review the report before sharing. Standalone users can run **StereoShutter_Feedback.exe** from its folder.
 Send full logs privately; do not post account or device information in public channels.
 
 [Discord](https://discord.gg/J6dgWXhAPy) · [info@stereoshutter.com](mailto:info@stereoshutter.com)

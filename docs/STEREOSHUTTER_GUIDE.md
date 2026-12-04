@@ -6,7 +6,7 @@
 
 **3D games, 3D films, Blu-ray 3D and 3D photos with your NVIDIA 3D Vision glasses, and now with Samsung SSG-5100GB TV glasses too (experimental).<br>OLED at 240 / 360 Hz with optional HDR output; 3D Vision monitors with LightBoost, including NVIDIA Surround.**
 
-[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.209-2ea44f)](#documentation-and-licence)
+[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.221-2ea44f)](#documentation-and-licence)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](#stereoshutter-photos)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-31363B?logo=windows&logoColor=76B900)
@@ -17,11 +17,11 @@
 
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter 0.18.111.209](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip)
+### [⬇️ Download StereoShutter Standalone 0.18.111.221](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip)
 
 [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [Changelog](../CHANGELOG.md) · [Discord community](https://discord.gg/J6dgWXhAPy) — optional help and discussion; no Discord account is needed to download.
 
-**StereoShutter Manager 0.1.116 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Project overview](../README.md)
+**StereoShutter Manager 0.1.136 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Project overview](../README.md)
 
 [Highlights](#highlights) · [🧩 Manager](#stereoshutter-manager) · [🎮 Games](#games) · [⚠️ Multiplayer safety](#multiplayer-and-anti-cheat) · [Quick start](#quick-start) · [📺 Samsung glasses](#samsung-ssg-5100gb-glasses) · [Tools](#the-tools) · [🎬 Player](#stereoshutter-player) · [📷 Photos](#stereoshutter-photos) · [📸 3D photos of games](#3d-photos-of-games) · [Monitors](#monitors) · [Display modes](#display-modes) · [Stability](#game-pacing-and-automatic-stability) · [HDR](#hdr-input-and-output) · [Reporting a problem](#reporting-a-problem) · [FAQ](#faq) · [Credits](#acknowledgements) · [📖 Manuals](#documentation-and-licence)
 
@@ -31,9 +31,9 @@
 
 **Bring your legacy NVIDIA 3D Vision glasses back to life.** StereoShutter shows stereoscopic images and synchronizes the shutter glasses with the monitor. It uses NVIDIA's emitter USB driver and works alongside the installed NVIDIA graphics driver, without the discontinued 3D Vision graphics driver. It also drives **Samsung SSG-5100GB** TV glasses over Bluetooth, with a TP-Link UB500 USB adapter and no NVIDIA emitter (experimental). It is an independent application that complements existing 3D communities and game fixes.
 
-For games, a 3D fix supplies the left and right views: a community **geo-11 fix** from HelixMod in DirectX 11 games, or a **StereoShutter Engine fix** in DirectX 12 games, in geometric 3D with each eye rendered from its own camera. **StereoShutter Manager**, a separate download, installs both kinds and sets up the glasses. Engine fixes are separate game-specific downloads, not included in this ZIP. **StereoShutter Player 1.0.4** brings 3D films, unencrypted Blu-ray 3D and 3D videos playing in a browser to the same glasses, and **StereoShutter Photos 1.0.3** shows 3D photos, both with **HDR output to make them brighter through the glasses**. StereoShutter handles the presentation, the timing and the glasses' values. It does not turn 2D pictures into 3D.
+For games, a 3D fix supplies the left and right views: a community **geo-11 fix** from HelixMod in DirectX 11 games, or a **StereoShutter Engine fix** for a supported DirectX 9 or DirectX 12 game, in geometric 3D with each eye rendered from its own camera. **StereoShutter Manager**, a separate download, installs both kinds and sets up the glasses. Engine fixes are separate game-specific downloads, not included in this ZIP. **StereoShutter Player 1.0.4** brings 3D films, unencrypted Blu-ray 3D and 3D videos playing in a browser to the same glasses, and **StereoShutter Photos 1.0.3** shows 3D photos, both with **HDR output to make them brighter through the glasses**. StereoShutter handles the presentation, the timing and the glasses' values. It does not turn 2D pictures into 3D.
 
-> 🎮 **Start with the manual geo-11 installation:** first install your game’s **geo-11 fix** from [HelixMod](https://helixmod.blogspot.com/search/label/geo-11), following that game’s instructions, **then** add StereoShutter to the same game folder and run **StereoShutter_geo-11_Setup**. StereoShutter does not make arbitrary games 3D. [Manager](#stereoshutter-manager) offers an integrated workflow. [Games](#games) · Player and Photos do not need game fixes.
+> **New to StereoShutter?** Download [StereoShutter Manager](#stereoshutter-manager) and follow its 3D setup guide. For a manual geo-11 installation, use the [standalone instructions](#quick-start). Player and Photos can open stereoscopic media independently.
 
 StereoShutter, the Player and Photos each come with an **illustrated manual in English and Spanish** (PDF); the StereoShutter manual has a chapter on the Manager, whose full guide is included in its separate download.
 
@@ -47,14 +47,14 @@ StereoShutter, the Player and Photos each come with an **illustrated manual in E
 - 📺 **Samsung SSG-5100GB glasses (experimental):** over Bluetooth with a TP-Link UB500 USB adapter, on an OLED monitor at 240 or 360 Hz, with no NVIDIA emitter; one general glasses profile for every game. [More](#samsung-ssg-5100gb-glasses)
 - 🎮 **DirectX 12 games in geometric 3D:** StereoShutter Engine fixes, with ray tracing, DLSS Super Resolution and DLSS Frame Generation in both eyes. Game fixes, starting with The Witcher 3, have separate releases and are not part of this ZIP. [More](#directx-12-stereoshutter-engine)
 - 🕶️ **Steadier glasses:** after a hitch of the computer, or when another window comes in front, a short neutral moment instead of a picture in the wrong eye; a refresh that Windows counts twice no longer restarts the glasses' timing; less work for the graphics card at 60 cycles a second. [More](#game-pacing-and-automatic-stability)
-- 🛡️ **Hardware-accelerated GPU scheduling (HAGS) works:** StereoShutter asks Windows for administrator rights for a small helper that keeps its images first on the graphics card. [More](#2-nvidia-and-windows-settings)
+- 🛡️ **Hardware-accelerated GPU scheduling (HAGS) works:** With HAGS enabled, the game’s graphics-priority setting controls whether StereoShutter requests elevated scheduling. [More](#2-nvidia-and-windows-settings)
 - 🎯 **The automatic queue goes up without restarting the picture, and comes down again** after 10 minutes of calm play.
 - ☀️ **Bright-area limit for OLED monitors** with HDR and the black refresh: large very bright areas no longer make the monitor's own brightness limiter flicker (**Ctrl+Alt+End**, **Ctrl+Alt+Home**). [More](#hdr-input-and-output)
 - 📸 **3D photos of games:** **Ctrl+Alt+P** saves the game's picture as a side-by-side JPG, an HDR JPEG XR or a red-cyan anaglyph. [More](#3d-photos-of-games)
 - 🎮 **32-bit games:** DirectX 11 games of 32 bits work with geo-11 too, through the new **StereoShutter_host32.dll**; the geo-11 setup chooses the right DLL, and sets up fixes made for 3DMigoto Loader.
 - 🖥️ **More refresh rates:** 300 Hz at 75 cycles a second, 371–555 Hz (480 Hz at 80 cycles), and 3D Vision monitors at a refresh rate their NVIDIA table does not have, from 198 Hz.
-- 🎬 **Player 1.0.4** plays a video again after its end; **StereoShutter_Feedback 0.18.79** prepares the file even when the game did not open.
-- 🔐 **Update the host DLLs too:** StereoShutter 0.18.111.209 works only with the StereoShutter_host.dll and StereoShutter_host32.dll of its own download (0.18.32), which also give the Samsung glasses the picture of geo-11 games.
+- 🎬 **Player 1.0.4** plays a video again after its end; **StereoShutter_Feedback** prepares the file even when the game did not open.
+- 🔐 **Update the host DLLs too:** Use the x86 or x64 host DLL from the same package as the presenter when manually updating a geo-11 installation.
 
 All the changes are in the [changelog](../CHANGELOG.md).
 
@@ -148,7 +148,7 @@ When something goes wrong, **StereoShutter_Feedback** records one game session i
 
 - 🧩 **StereoShutter Manager (separate download):** games, fixes, glasses and 3D output in one program, released separately.
 - 🕶️ **Two kinds of glasses:** NVIDIA 3D Vision with their USB emitter, and Samsung SSG-5100GB over Bluetooth (experimental).
-- 🎮 **Game integration:** DirectX 11 games, 64-bit and 32-bit, through geo-11 and StereoShutter's host DLLs, connected by a setup tool with undo; fixes made for 3DMigoto Loader too. DirectX 12 games through StereoShutter Engine fixes.
+- 🎮 **Game integration:** DirectX 11 games, 64-bit and 32-bit, through geo-11 and StereoShutter's host DLLs, connected by a setup tool with undo; fixes made for 3DMigoto Loader too. Supported DirectX 9 and DirectX 12 games use their game-specific StereoShutter Engine fixes.
 - 🎯 **Pacing:** the game's frames in step with the glasses: **60 cycles a second at 360 Hz** (90 for games that keep 90), **60 at 240 Hz**, **75 at 300 Hz**.
 - 📸 **3D photos of games:** one key saves the game's picture as a side-by-side JPG for 3D photo programs, VR viewers and StereoShutter Photos, in HDR too, or as a red-cyan anaglyph.
 - 🧭 **Glasses setup:** a guided assistant, and a quick setup inside a paused game; the values are shared by every game folder.
@@ -157,26 +157,25 @@ When something goes wrong, **StereoShutter_Feedback** records one game session i
 
 ## StereoShutter Manager
 
-**StereoShutter Manager 0.1.116** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
+**StereoShutter Manager 0.1.136** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
 
-- 🔎 **It finds your installed games** and shows which ones have a 3D fix: community **geo-11 fixes published on HelixMod**, with each author's instructions and credits, and **StereoShutter Engine fixes** for DirectX 12 games.
+- 🔎 **It finds your installed games** and shows which ones have a 3D fix: community **geo-11 fixes published on HelixMod**, with each author's instructions and credits, and **StereoShutter Engine fixes** for supported DirectX 9 and DirectX 12 games.
 - 📦 **It installs, updates and removes a fix,** and keeps a copy of what it changes, so that the game can go back to how it was.
 - 🕶️ **Glasses:** one general profile for every game, NVIDIA 3D Vision or Samsung SSG-5100GB (experimental), with the test bars and the calibration. A game can keep a profile of its own.
 - 🖥️ **3D output of the Engine fixes:** shutter glasses through StereoShutter, native Leia SR, side-by-side and top-bottom for 3D TVs and projectors, anaglyph, interlaced, checkerboard and Katanga.
 - 🎬 **Photos & video:** it downloads, updates and opens StereoShutter Player and StereoShutter Photos.
 - 🔐 **Checked downloads:** what the Manager downloads is signed and checked before it is installed. HelixMod fixes come from their authors' own pages.
-- 🆓 **No account for what is free:** free fixes, the glasses, the Player and Photos need no sign-in. Signing in is only for the early access of Ko-fi members to new Engine fixes, which are free for everyone a few days later.
+- 🆓 **No account for what is free:** free fixes, the glasses, the Player and Photos need no sign-in. Sign in for features included in your membership.
 - 🌍 **Seven languages:** English, Spanish, Italian, French, German, Portuguese and Russian.
 
 **How to use Manager**
 
-1. **Start it.** Extract the Manager's ZIP to a folder where you can write and run **StereoShutterManager.exe**. Windows 10 or 11, 64-bit. It looks for its own updates and asks before it restarts to apply one.
-2. **Library.** It lists the installed games it has found (Steam, Epic, Ubisoft Connect, GOG, EA and other launchers) and shows which ones have a 3D fix. **Scan again** looks again after you install or move a game, **Add game** lets you choose a game's executable yourself, and **Search games** (Ctrl+F) filters the list.
-3. **Install a fix.** Open the game (**View details**), read the author's instructions and press **Install fix**, with the game closed. For a geo-11 fix from HelixMod, choose **StereoShutter** as its output when the Manager asks. It keeps a copy of what it changes.
-4. **Glasses.** **Glasses**, at the top, holds the general profile that every game uses: choose **NVIDIA 3D Vision 2** or **Samsung 3D (Bluetooth)**, save, and press **Test glasses** to adjust them with the two bars. A game that needs other values keeps its own: on its page, **Use own settings**; **Use general profile** goes back.
-5. **Play.** **Play** starts the game once its fix is ready.
-6. **Take a fix out.** On the game's page, **Uninstall fix**, with the game closed: the Manager puts back the files it kept. **Repair fix** restores a fix's damaged or missing files, and **Backup history** brings back earlier saved settings.
-7. **Photos & video** downloads, updates and opens StereoShutter Player and StereoShutter Photos.
+1. Extract the Manager ZIP to a writable folder and run **StereoShutterManager.exe** on Windows 10 or 11 (64-bit). The **3D setup guide** opens the first time.
+2. Select your game, then the picture of your screen or headset. **Back** lets you change equipment while keeping the game selected. If the guide offers **Install fix**, close the game, read the author's instructions and install its fix. To add a missing game later, use **Library → Add game** and choose the game executable.
+3. For NVIDIA shutter glasses, connect the USB emitter. A certified 3D Vision monitor in a recognised factory mode can use its built-in timings. For Samsung SSG-5100GB glasses, connect the supported TP-Link UB500. With either model, the guide checks for an existing profile. Choose **Synchronize my glasses** if the guide reports missing synchronization, or **Review glasses profile** if it cannot verify your saved settings.
+4. Save the output with **Use for this game only** or **Set as default for all games**. The default applies to compatible games and preserves individual output choices. Select **Start game** when the guide shows the game is ready.
+5. For a managed game, open **Library → your game → 3D components → Update in this game** when a compatible StereoShutter update is offered. **Update all fixes** in the Library updates installed fixes that have a newer version. The Manager also checks for its own application updates.
+6. For video and photos, open **Photos & video** in the Manager. For troubleshooting in a game, open its Library page and choose **Troubleshoot a problem**.
 
 The Manager's full user guide and its privacy notes are included in its separate download (`docs\USER_GUIDE.md`, `PRIVACY.txt`). ⚠️ Read [Multiplayer and anti-cheat](#multiplayer-and-anti-cheat) before installing a fix.
 
@@ -184,7 +183,7 @@ The Manager's full user guide and its privacy notes are included in its separate
 
 A game needs a **3D fix** that supplies the left and right views. These fixes are distributed separately from this StereoShutter ZIP. Manager manages both kinds:
 
-| | DirectX 11 games | DirectX 12 games |
+| | DirectX 11 games | DirectX 9 and DirectX 12 games |
 |---|---|---|
 | **The fix** | A community **geo-11** fix from [HelixMod](https://helixmod.blogspot.com/search/label/geo-11), the work of its author | A **StereoShutter Engine** fix, made game by game |
 | **How it gets in** | Manager, or by hand as described below | A separate Engine fix, installed through Manager |
@@ -205,7 +204,7 @@ This setup by hand is for **DirectX 11 / geo-11**. **Player and Photos do not ne
 - **Ray tracing, DLSS Super Resolution and DLSS Frame Generation in both eyes,** where the game has them.
 - **Separate game-fix releases.** Each fix includes the Engine version it needs. These packages are not included in this StereoShutter ZIP; Manager downloads and installs them separately.
 - **The Witcher 3 (DirectX 12)** is the first supported Engine title. **Marvel’s Guardians of the Galaxy** is next, and **Star Wars Outlaws** is in development. Game-fix availability and updates are announced separately.
-- **New fixes reach Ko-fi members (Beta and Priority) a few days early,** and are then free for everyone.
+- **Public fixes are free to download without an account.** Check the Manager catalogue for the current release and the instructions for your edition of the game.
 - **3D outputs:** shutter glasses through StereoShutter (NVIDIA 3D Vision, and Samsung SSG-5100GB (experimental)), native Leia SR, side-by-side and top-bottom (half or full) for 3D TVs and projectors, anaglyph, interlaced, checkerboard and Katanga.
 
 ## Multiplayer and anti-cheat
@@ -234,7 +233,8 @@ Only one program should drive the emitter. Close other glasses software and VR s
 
 **Three settings.** StereoShutter checks them at the start and says on screen if something is missing.
 
-1. **Hardware-accelerated GPU scheduling (HAGS): on or off.** Settings → System → Display → Graphics settings. Games' frame generation needs it on. With it on, the game in front goes first on the graphics card, so each time StereoShutter starts it asks Windows for **administrator rights for a small helper** of its own, which keeps StereoShutter in the graphics card's realtime class while it runs: **answer yes**. With no, StereoShutter runs all the same and its images may come late (flicker). `[Output] hags_realtime = no` never asks. After switching HAGS, restart Windows.
+1. **Hardware-accelerated GPU scheduling (HAGS).** In Windows, open **Settings → System → Display → Graphics**. If HAGS is enabled and **Graphics card priority (HAGS)** is set to **Ask Windows for priority** (INI value `auto`), StereoShutter may request administrator permission for its scheduling helper. **Do not ask** (`no`) is suitable for exclusive fullscreen and keeps the prompt out of the game. If Windows HAGS is disabled, this setting has no effect.
+
 2. **Global Low Latency Mode: On or Off, never Ultra.** NVIDIA Control Panel → Manage 3D settings → Global Settings. Ultra in a single game's profile is fine.
 3. **G-SYNC off on the glasses' monitor** (Fixed Refresh). 3D Vision monitors have no G-SYNC.
 
@@ -244,7 +244,7 @@ In the game: vertical sync off. While playing, keep the game in front and close 
 
 ### 3. Download and set up the glasses
 
-Download **StereoShutter-0.18.111.209.zip** from [Releases](https://github.com/murdavs/StereoShutter/releases/latest) and compare its SHA-256 with the one published there. The current programs are unsigned, so Windows may warn or block them; read the [digital-signature FAQ](#faq) before running them. Extract it to a folder where you can write. It has three folders:
+Download **StereoShutter.zip** from [Releases](https://github.com/murdavs/StereoShutter/releases/latest) and compare its SHA-256 with the one published there. The current programs are unsigned, so Windows may warn or block them; read the [digital-signature FAQ](#faq) before running them. Extract it to a folder where you can write. It has three folders:
 
 | Folder | What it is |
 |---|---|
@@ -252,7 +252,7 @@ Download **StereoShutter-0.18.111.209.zip** from [Releases](https://github.com/m
 | **StereoShutter Player** | The 3D video player, with its own copy of StereoShutter |
 | **StereoShutter Photos** | The 3D photo viewer, with its own copy of StereoShutter and three sample photos |
 
-Set Windows to the refresh rate you will play at and run **StereoShutter_Setup.exe** in the StereoShutter folder. This adjusts NVIDIA 3D Vision glasses (for the Samsung ones see [Samsung SSG-5100GB glasses](#samsung-ssg-5100gb-glasses)); **StereoShutter_geo-11_Setup.exe** is the separate tool that connects each game in step 4.
+Set Windows to the refresh rate you will play at. If your NVIDIA glasses already have a working profile for that display and mode, or a certified monitor is using its verified factory timing, continue to the game setup. To calibrate a new profile, run **StereoShutter_Setup.exe** in the StereoShutter folder. This adjusts NVIDIA 3D Vision glasses (for the Samsung ones see [Samsung SSG-5100GB glasses](#samsung-ssg-5100gb-glasses)); **StereoShutter_geo-11_Setup.exe** is the separate tool that connects each game in step 4.
 
 | Step | What you see | What to do |
 |---|---|---|
@@ -270,7 +270,7 @@ It is done once for each monitor and refresh rate, and works for every game, the
 **DirectX 11 / geo-11 — follow this order:**
 
 1. **Install the game's fix first.** Find and download its geo-11 fix from [HelixMod](https://helixmod.blogspot.com/search/label/geo-11). Follow the game's instructions, including its required game version, DirectX/API mode and settings. StereoShutter does not install this fix.
-2. **Copy the contents, not the enclosing folder.** With the game closed, open the extracted ZIP's **StereoShutter** folder and copy its contents into the folder containing the actual game .exe and the installed HelixMod fix. **StereoShutter.exe and StereoShutter_geo-11_Setup.exe must sit beside the game's executable, not inside an extra StereoShutter subfolder.** Follow the fix's game-specific folder instructions; do not use the launcher's folder. Player and Photos stay separate. If updating an existing installation, back it up, keep that game's StereoShutter.ini (it holds its saved settings) and **replace StereoShutter_host.dll too** (StereoShutter_host32.dll in a 32-bit game): StereoShutter 0.18.111.209 works only with the host DLLs of its own download.
+2. **Copy the contents, not the enclosing folder.** With the game closed, open the extracted ZIP's **StereoShutter** folder and copy its contents into the folder containing the actual game .exe and the installed HelixMod fix. **StereoShutter.exe and StereoShutter_geo-11_Setup.exe must sit beside the game's executable, not inside an extra StereoShutter subfolder.** Follow the fix's game-specific folder instructions; do not use the launcher's folder. Player and Photos stay separate. If updating an existing installation, back it up, keep that game's StereoShutter.ini (it holds its saved settings) and **replace StereoShutter_host.dll too** (StereoShutter_host32.dll in a 32-bit game): use the host DLL from the same download as the presenter.
 3. **Connect the installed fix.** Run **StereoShutter_geo-11_Setup.exe** from that same game folder. Read the changes it proposes and press Enter to apply them. This is the game-integration setup, not the glasses assistant.
 4. **Launch the game and wait for the window to settle.** Games often change resolution or switch between windowed and fullscreen modes during startup. StereoShutter waits for those changes to finish: **3D activates automatically 5–10 seconds after the game window and resolution become stable**, not 5–10 seconds after launching the game. This delay avoids activating 3D during the startup display transitions.
 
@@ -298,7 +298,7 @@ It also gets the fix ready: `full_screen = 0` and `create_profile = 0` where the
 |---|---|
 | Ctrl+T | Turn the 3D off and on |
 | Ctrl+Alt+S | Swap the eyes |
-| Ctrl+Alt+K | The keys, then the settings for this game, then the quick setup (pause the game first) |
+| Ctrl+Alt+K | Open the in-game menu, including settings and shortcuts |
 | Ctrl+Alt+Enter | Save the glasses' values, the HDR settings and the FPS counter for this game |
 | Ctrl+Alt+← / → | The glasses' phase, 10 µs a press (with Shift, 100 µs) |
 | Ctrl+Alt+↑ / ↓ | How long the lenses stay open, 10 µs a press (with Shift, 100 µs) |
@@ -344,7 +344,7 @@ The glasses window saves the choices in that folder’s StereoShutter.ini. They 
 **In games**
 
 - **StereoShutter Engine fixes** work with these glasses as with NVIDIA's.
-- **Games with geo-11 need StereoShutter_host.dll 0.18.32 or later** next to StereoShutter.exe (StereoShutter_host32.dll in a 32-bit game), the ones of this download: they hand the game's picture to StereoShutter as complete pairs, which these glasses need.
+- **Games with geo-11 need the matching StereoShutter_host.dll** next to StereoShutter.exe (StereoShutter_host32.dll in a 32-bit game), the ones of this download: they hand the game's picture to StereoShutter as complete pairs, which these glasses need.
 - **Ctrl+Alt+K** in the game shows the keys, then the settings, then the two bars for a quick adjustment.
 
 **Good to know**
@@ -366,7 +366,7 @@ Each tool is a small program with its own icon, in the StereoShutter folder.
 | <img src="icons/geo11-setup.png" width="40" alt=""><br>**StereoShutter_geo-11_Setup** | Connects StereoShutter to geo-11 in a game's folder and gets the fix ready, or undoes it. |
 | <img src="icons/undo-lightboost.png" width="40" alt=""><br>**StereoShutter_Undo_LightBoost** | Puts a monitor's previous signal back if LightBoost was left on. |
 | <img src="icons/surround-setup.png" width="40" alt=""><br>**StereoShutter_LightBoost_Surround_Setup** | Prepares LightBoost on an NVIDIA Surround grid, once. |
-| <img src="icons/surround-undo.png" width="40" alt=""><br>**StereoShutter_LightBoost_Surround_Undo** | Removes it. |
+| <img src="icons/surround-undo.png" width="40" alt=""><br>**StereoShutter_LightBoost_Surround_Undo** | Removes the LightBoost preparation saved by the Surround setup. |
 | <img src="icons/feedback.png" width="40" alt=""><br>**StereoShutter_Feedback** | Records your next game session to [report a problem](#reporting-a-problem). |
 
 ## StereoShutter Player
@@ -391,7 +391,7 @@ Drag a video, an ISO image or a Blu-ray folder onto **StereoShutter_Player.exe**
 - 💬 **Subtitles:** text and PGS tracks of Matroska files, and SRT, ASS or SSA files beside the film, at their own depth and size.
 - 🌍 **Seven languages:** English, Spanish, Italian, French, German, Portuguese and Russian.
 
-**It needs:** Windows 10 or 11, 64-bit, a DirectX 12 graphics card, the glasses set up, and **VLC media player 3, 64-bit**, installed separately for files and Blu-rays ([VideoLAN](https://www.videolan.org/vlc/); VLC is not included, VLC 4 is not supported). Window capture needs Windows 10 version 1903 or later. Its folder in the download includes StereoShutter 0.18.111.209 with settings for films.
+**It needs:** Windows 10 or 11, 64-bit, a DirectX 12 graphics card, the glasses set up, and **VLC media player 3, 64-bit**, installed separately for files and Blu-rays ([VideoLAN](https://www.videolan.org/vlc/); VLC is not included, VLC 4 is not supported). Window capture needs Windows 10 version 1903 or later. Its folder in the download includes the RC20 Public presenter with settings for films.
 
 **Not supported:** a film's own HDR (HDR films are shown as normal pictures, which StereoShutter's HDR output then brightens), encrypted Blu-rays, disc menus and disc subtitles, MVC 3D inside MKV files, subtitles of other containers and VobSub.
 
@@ -467,11 +467,11 @@ At **360–370 Hz**, three refreshes per eye are the default; below 360 Hz Stere
 
 **Other refresh rates within the supported ranges work by design, but have not been tested on a real monitor.** The tested entries above identify the practical observations; they are not a test of every rate or monitor in a range.
 
-Timing support does not guarantee clean 3D. Use the [monitor compatibility matrix](#monitors) to assess panel response and strobing. NVIDIA Surround requires the dedicated [LightBoost setup](#lightboost-in-nvidia-surround).
+Timing support does not guarantee clean 3D. Use the [monitor compatibility matrix](#monitors) to assess panel response and strobing. See [LightBoost in NVIDIA Surround](#lightboost-in-nvidia-surround) if the group displays only 2D.
 
 Use a **PC monitor** at the actual selected refresh rate and resolution; televisions are not supported. A monitor's maximum advertised refresh rate does not validate every mode or guarantee low ghosting. **371–555 Hz, 480 Hz included, work by design but have not been tried on a real monitor yet.**
 
-The setup balances lens-open time against ghosting: **a shorter opening reduces ghosting but makes the picture darker**. Calibrate each monitor and refresh rate, then choose the balance that works for your display.
+The setup balances lens-open time against ghosting: **a shorter opening reduces ghosting but makes the picture darker**. Adjust a new profile for the monitor and refresh rate you use. Keep a working saved profile or a recognised certified display’s factory timing.
 
 ### 360 Hz: 60 or 90 cycles
 
@@ -510,9 +510,14 @@ The setup balances how long each lens stays open against crosstalk. On 3D Vision
 
 <img src="icons/surround-setup.png" width="80" align="right" alt="">
 
-Set up NVIDIA Surround at a resolution and refresh rate of the monitors' NVIDIA table, usually 120 or 144 Hz. Save your work and close games, then run **StereoShutter_LightBoost_Surround_Setup**: it explains the operation and waits for **YES**. It separates the grid for a moment, saves each monitor's timing, puts the grid back and checks it. With `[Monitor] lightboost_surround = auto`, the timing is used while playing and the previous signal is put back at the end. **StereoShutter_LightBoost_Surround_Undo** removes it.
+**If you already see 3D across all three monitors, keep your current group.** The supported setup uses three NVIDIA 3D Vision-certified monitors with a common display mode, NVIDIA glasses and the emitter. Many games let you select the group’s combined resolution.
 
-These tools change the display configuration through NVIDIA's driver: the screen can go black for a moment, and a failed change can hang or restart the computer.
+1. Open **Glasses** in the Manager, select NVIDIA 3D Vision, then **NVIDIA 3D Vision Surround · LightBoost → Show setup steps** when the setup is detected.
+2. If the three monitors are separate desktops, choose **Open NVIDIA settings**. In the NVIDIA Control Panel, select **Configure Surround, PhysX → Span displays with Surround → Configure**. Arrange the monitors as they stand on your desk and apply a resolution and refresh rate supported by all three. Return to the Manager and choose **Check again**.
+3. If the group is active at a compatible mode and you still see 2D with StereoShutter output, save your work and close games, display settings and other 3D applications. Select **Prepare LightBoost**. For standalone setup, extract the complete ZIP and run **StereoShutter_LightBoost_Surround_Setup.exe** beside **StereoShutter.exe**. Type **YES** and press Enter. The displays may briefly go dark while the tool separates the group, adds missing timings and restores the arrangement. A normal preparation does not require restarting Windows.
+4. To undo the preparation, use **Remove LightBoost setup** in the Manager, or **StereoShutter_LightBoost_Surround_Undo.exe** in the same standalone folder. Keep **StereoShutter_lightboost_surround.json** for recovery. The tool removes only the timings it can identify as its own. If a Manager operation was interrupted and **Restore previous group** appears, use it to recover the saved group. To return to three separate desktops, clear **Span displays with Surround** in NVIDIA settings and apply.
+
+StereoShutter tries to restore Windows monitor positions when entering or leaving 3D Vision mode changes the layout. Restoration depends on identifying the same connected displays. If the layout still looks wrong, check the group order in NVIDIA settings and the surrounding desktop in **Windows Settings → System → Display**.
 
 ## Game pacing and automatic stability
 
@@ -564,7 +569,9 @@ In geo-11 games, the geo-11 setup turns geo-11's own exclusive full screen off i
 
 ## Reporting a problem
 
-**StereoShutter_Feedback** prepares one file with what is needed to find the cause of a problem:
+**Managed installation.** Open **Library → your game → Troubleshoot a problem** and follow the instructions for that game and output. Reproduce the problem, close the game and review the report before sharing. Send full diagnostic reports privately.
+
+**Standalone installation.** **StereoShutter_Feedback** in the game folder can record the next session:
 
 1. Open **StereoShutter_Feedback** (next to StereoShutter.exe, in the game's folder), press **Record the next game session** and then **OK, close this window**.
 2. Start the game as usual and play until the problem shows. The screen says that the session is being recorded.
@@ -581,13 +588,13 @@ It records only that session, and sends nothing by itself. Review the ZIP before
 No. Manual installation in a game with a geo-11 fix, Player and Photos work independently. Manager is supplied in a separate ZIP and brings these operations and Engine fix installation into one window. It is not included in this ZIP.
 
 **Do I need an account or a subscription?**
-No. This StereoShutter download, Player, Photos and HelixMod’s geo-11 fixes are free and need no sign-in. Public Engine fixes are also free; their releases are separate from this ZIP. Manager uses sign-in only for Ko-fi Beta and Priority early access to new Engine fixes, which become free for everyone a few days later.
+No. This StereoShutter download, Player, Photos and HelixMod’s geo-11 fixes are free and need no sign-in. Public Engine fixes are also free; their releases are separate from this ZIP. A Manager account unlocks eligible member features. The experimental DLSS 5 trial is available from Beta and requires a separately supplied library. Video recording requires Priority or equivalent access.
 
 **Are the downloads digitally signed?**
 No. Current downloads are unsigned. Download from this repository's Releases and compare the published SHA-256. ZIP Properties → Unblock does not sign the files or guarantee that Windows or antivirus warnings disappear. If a download is blocked, review the warning and verify the source; do not disable protections just to run it.
 
 **Does StereoShutter make any game stereoscopic?**
-No: the game needs a 3D fix that supplies left and right views, a geo-11 fix in DirectX 11 games or a StereoShutter Engine fix in DirectX 12 games. StereoShutter shows them and drives the glasses. The Player and Photos likewise need 3D sources; they do not turn 2D into 3D.
+No: the game needs a 3D fix that supplies left and right views, a geo-11 fix in DirectX 11 games or a StereoShutter Engine fix for supported DirectX 9 or DirectX 12 games. StereoShutter shows them and drives the glasses. The Player and Photos likewise need 3D sources; they do not turn 2D into 3D.
 
 **The depth looks reversed.**
 Ctrl+Alt+S, then Ctrl+Alt+Enter to save. Over a game and with HDR the values are saved apart from the test pattern's.
@@ -596,7 +603,7 @@ Ctrl+Alt+S, then Ctrl+Alt+Enter to save. Over a game and with HDR the values are
 Check the [three settings](#2-nvidia-and-windows-settings), keep the game in front, close the game's launcher and programs that draw (browsers, videos), and follow the messages on the screen. **Do not change global V-Sync or add a global FPS limit for StereoShutter.** If it goes on, [report it](#reporting-a-problem).
 
 **Windows asks for administrator rights each time StereoShutter starts.**
-That is hardware-accelerated GPU scheduling (HAGS) on: StereoShutter's helper keeps it in the graphics card's realtime class while it runs, so that its images are not held behind the game's frames. Answer yes. Not to be asked: turn HAGS off (Windows Settings → System → Display → Graphics settings, then restart Windows), or write `[Output] hags_realtime = no` (with HAGS on, the glasses may then flicker).
+On a system with HAGS enabled, a game may allow StereoShutter to request higher GPU priority. To suppress that request for this game, select **Do not ask** in its **Graphics card priority (HAGS)** setting or use `hags_realtime = no` under `[Output]` in its StereoShutter.ini. You can leave Windows HAGS enabled.
 
 **After updating, the 3D does not start in a game.**
 Replace StereoShutter_host.dll in that game's folder too (StereoShutter_host32.dll in a 32-bit game) with the one of the same download: StereoShutter does not connect to the host DLL of an older version.
@@ -604,11 +611,12 @@ Replace StereoShutter_host.dll in that game's folder too (StereoShutter_host32.d
 **A large bright sky or sand flickers on my OLED, even without the glasses.**
 With HDR output and the black refresh between the eyes, try `[Output] hdr_bfi_limit = scene` in that game's StereoShutter.ini ([HDR](#hdr-input-and-output)). Turning off the monitor's dynamic brightness boost helps too.
 
-**The program calls itself "0.18.111 V2 Samsung RC9".**
-That is this version, StereoShutter 0.18.111.209: the name inside the program is the one of the build that added the Samsung glasses.
+**Why does the public package say 0.18.111.221 and the executable report 0.18.111.220?**
+
+The public release notes identify the standalone ZIP as 0.18.111.221 and its presenter as RC20 (0.18.111.220). Check the ZIP’s SHA-256 against the [release](https://github.com/murdavs/StereoShutter/releases/latest) to identify the distribution.
 
 **The Samsung glasses do not start.**
-Check that the TP-Link UB500 is connected with TP-Link's own driver, that no other StereoShutter is running, that the monitor is an OLED at 240 or 360 Hz, and that the glasses are on and close to the adapter: a short press of their button once the picture is ready, about two seconds the first time. In a geo-11 game, StereoShutter_host.dll must be the 0.18.32 of this download. If the adapter is left without its driver, open `StereoShutter.exe --settings` and press **Recuperar USB** (recover USB).
+Check that the TP-Link UB500 is connected with TP-Link's own driver, that no other StereoShutter is running, that the monitor is an OLED at 240 or 360 Hz, and that the glasses are on and close to the adapter: a short press of their button once the picture is ready, about two seconds the first time. For a geo-11 game, use the x86 or x64 host DLL from the same package as the presenter. If the adapter is left without its driver, open `StereoShutter.exe --settings` and press **Recuperar USB** (recover USB).
 
 **Can I use other Bluetooth 3D glasses, or another adapter?**
 Not for now: the experimental support is for Samsung SSG-5100GB glasses with a TP-Link UB500 adapter.
@@ -617,7 +625,7 @@ Not for now: the experimental support is for Samsung SSG-5100GB glasses with a T
 Try `[Host] pace_hook = no` in its StereoShutter.ini and give the game its own FPS limit.
 
 **How do I stop or remove it?**
-Ctrl+Alt+F12 stops StereoShutter without closing the game. For this manual installation, undo the Surround timings if you prepared them, run the geo-11 setup and choose UNDO, then delete StereoShutter’s files from the game’s folder. Manager provides uninstall and backup restoration for fixes it installs. StereoShutter leaves nothing running after it closes.
+Ctrl+Alt+F12 stops StereoShutter without closing the game. For a manual geo-11 installation, run the geo-11 setup, choose UNDO, then remove the files you added to that game. Keep a working Surround setup if you use it in other games. Before removing the last copy of its preparation tools, decide whether to undo the timings using the same installation. Manager provides uninstall and backup restoration for fixes it installs. StereoShutter leaves nothing running after it closes.
 
 **Is it open source?**
 No. StereoShutter, the Manager, the Player and Photos are free of charge under the licences included in each program's folder; the source code is not published. See the [StereoShutter licence](../StereoShutter_LICENSE.txt) for StereoShutter's terms. Keep each program's licence and its applicable third-party notices with any copies permitted by that licence. The notices for [StereoShutter](../StereoShutter_THIRD_PARTY.txt) and [Player](../StereoShutter_Player_THIRD_PARTY.txt) are also available here.
@@ -639,12 +647,12 @@ See the third-party notices for [StereoShutter](../StereoShutter_THIRD_PARTY.txt
 
 | | English | Español |
 |---|---|---|
-| **StereoShutter 0.18.111.209** | [Manual (PDF)](StereoShutter_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Manual_ES.pdf) |
+| **StereoShutter RC20 Public** | [Manual (PDF)](StereoShutter_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Manual_ES.pdf) |
 | **StereoShutter Player 1.0.4** | [Manual (PDF)](StereoShutter_Player_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Player_Manual_ES.pdf) |
 | **StereoShutter Photos 1.0.3** | [Manual (PDF)](StereoShutter_Photos_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Photos_Manual_ES.pdf) |
 | **StereoShutter Manager** (separate download) | [How to use it](#stereoshutter-manager) · full user guide in its download (`docs\USER_GUIDE.md`) | Capítulo 14 del manual de StereoShutter · guía completa (en inglés) en su descarga |
 
-[What's new](../WHATS_NEW.md) · [User guide (text)](../StereoShutter_README.txt) · [The settings file](../StereoShutter.ini) · [Release notes](../RELEASE_NOTES.md) · [Changes](../CHANGELOG.md)
+[What's new](../WHATS_NEW.md) · [Games README from the public ZIP (EN/ES)](../StereoShutter_README.txt) · [The settings file](../StereoShutter.ini) · [Release notes](../RELEASE_NOTES.md) · [Changes](../CHANGELOG.md)
 
 Copyright (C) 2026 murdavs. All rights reserved. StereoShutter is not made, supported or endorsed by NVIDIA, Samsung, TP-Link or the makers of the games. NVIDIA, 3D Vision, LightBoost and DLSS are trademarks of NVIDIA Corporation; Samsung, TP-Link, Leia and the names of the games are trademarks of their owners.
 

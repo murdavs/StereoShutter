@@ -1,6 +1,21 @@
 # StereoShutter Standalone 0.18.111.221
 
-The updated RC20 Public presenter is included for games, StereoShutter Player 1.0.4 and StereoShutter Photos 1.0.3. When you undo Surround preparation after a driver failure, retrying preserves a display timing you have recreated. The standalone package is 0.18.111.221. The executable reports RC20 (0.18.111.220).
+The Public package is **0.18.111.221**. Its presenter identifies itself as **RC20 (0.18.111.220)** in the executable. Games, StereoShutter Player and StereoShutter Photos all receive the updated presenter. [Download Standalone](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Checksums for this release](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.136/SHA256SUMS.txt)
+
+### Monitor layout and Surround
+
+- StereoShutter restores the original monitor positions if Windows rearranges the desktop on entering or leaving 3D Vision mode and the same displays can be identified.
+- If all three certified monitors already work in 3D with Surround, keep using that setup. If they form a working Surround desktop but stay in 2D with StereoShutter, the guide explains when to prepare LightBoost. Retrying removal after a driver failure now preserves a display timing you recreated. [Step-by-step Standalone guide](https://www.stereoshutter.com/guide/#surround-standalone)
+
+### Inside the standalone ZIP
+
+| Folder | What you'll find |
+|---|---|
+| **StereoShutter** | Public presenter for games, setup and test utilities, Feedback, 32-bit and 64-bit geo-11 hosts, and the Surround utilities `StereoShutter_LightBoost_Surround_Setup.exe` and `StereoShutter_LightBoost_Surround_Undo.exe`. |
+| **StereoShutter Player** | Player 1.0.4 for stereoscopic video. |
+| **StereoShutter Photos** | Photos 1.0.3 for stereoscopic pictures. |
+
+The ZIP includes English and Spanish PDF manuals. For game discovery, fix installation and managed updates, download the separate Manager. [English manual](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf) · [Manual en español](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Manager release notes](MANAGER_RELEASE_NOTES.md)
 
 ## Previous release · StereoShutter 0.18.111.209 + Manager 0.1.116
 
@@ -131,7 +146,7 @@ The manual explains each step: `StereoShutter/StereoShutter_Manual_EN.pdf` (in S
 - The programs are not digitally signed.
 - OLED monitors wear with brightness and time: keep the monitor's care features on and do not leave a bright still picture running.
 
-## Files
+## Files for the previous 0.18.111.209 release
 
 `StereoShutterManager-0.1.116.zip` — SHA-256 `29d67ad8c677c741e3ea5bcbd5ff3e3816de2e1d2931df421bafe50995d5770e`
 

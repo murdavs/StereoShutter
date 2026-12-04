@@ -1,5 +1,18 @@
 # Changes
 
+## Manager 0.1.136 and StereoShutter Standalone 0.18.111.221 — 2026-12-03
+
+- Manager's **Glasses** page detects compatible three-monitor NVIDIA 3D Vision Surround setups. It explains how to arrange the displays, choose a common refresh rate and decide whether to prepare LightBoost. Existing working groups can be used as they are.
+- StereoShutter restores desktop monitor positions after a 3D Vision mode change when it can identify the original displays. Retrying LightBoost removal after a driver failure preserves a display timing the user recreated.
+- Manager recognizes the updated StereoShutter editions when configuring DLSS 5.
+- The Public standalone bundle supplies the updated RC20 presenter for games, Player 1.0.4 and Photos 1.0.3. The bundle version is 0.18.111.221. The presenter executable displays 0.18.111.220.
+
+[Manager release notes](MANAGER_RELEASE_NOTES.md) · [Standalone release notes](RELEASE_NOTES.md) · [Release files](https://github.com/murdavs/StereoShutter/releases/tag/manager-v0.1.136)
+
+## Manager 0.1.135 — 2026-12-02
+
+The in-app updater delivered this version. It improved discovery of GOG installations on other drives, enabled The Witcher 2's fix for GOG and manually added game executables, and limited download checks to files belonging to the selected fix. Eligible public fixes gained a manual ZIP download under **Explore fixes → ⋯**.
+
 ## StereoShutter 0.18.111.209 — Samsung glasses (experimental), steadier glasses, HAGS, 3D photos, 32-bit games and more refresh rates — 2026-11-14
 
 One download, three folders: **StereoShutter 0.18.111.209** (with StereoShutter_host.dll and StereoShutter_host32.dll 0.18.32, StereoShutter_Feedback 0.18.79 and the tools), **StereoShutter Player 1.0.4** and **StereoShutter Photos 1.0.3**, each viewer with its own copy of StereoShutter. It brings together everything since 0.18.83; the versions in between were not published (the list at the end says what each one changed). The full text is in the [release notes](RELEASE_NOTES.md). **StereoShutter Manager 0.1.116** is supplied as a separate ZIP in this release; the standalone StereoShutter ZIP also works independently. See [Manager release notes](MANAGER_RELEASE_NOTES.md).

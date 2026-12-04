@@ -1,6 +1,15 @@
-# What's new since StereoShutter 0.18.83
+# What's new in StereoShutter
 
-The highlights. Every change, version by version, is in the [changelog](CHANGELOG.md).
+## Manager 0.1.136 and Standalone 0.18.111.221
+
+- **Three-screen NVIDIA 3D Vision Surround.** Open **Glasses** to check a compatible three-monitor setup. The guide shows how to order the displays and choose a refresh rate they share. If all three already work in 3D, you can start playing with your existing setup. [Surround guide](https://www.stereoshutter.com/guide/#surround)
+- **Monitor positions.** When entering or leaving 3D Vision mode causes Windows to rearrange the desktop, StereoShutter restores the saved positions once it recognizes the same displays.
+- **DLSS 5.** The Manager recognizes the updated StereoShutter editions when configuring this experimental member feature.
+- **Standalone tools.** The Public download includes the presenter for games, Player 1.0.4, Photos 1.0.3 and the tools to prepare LightBoost or undo a previous preparation. [Standalone notes](RELEASE_NOTES.md)
+
+The [Manager release notes](MANAGER_RELEASE_NOTES.md) also cover the guided display setup, improved GOG detection and manual ZIP downloads introduced in earlier updates. [Full changelog](CHANGELOG.md)
+
+## Earlier highlights since StereoShutter 0.18.83
 
 ## 🕶️ StereoShutter 0.18.111.209
 

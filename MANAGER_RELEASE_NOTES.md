@@ -15,6 +15,17 @@ The separate standalone bundle 0.18.111.221 includes the same Public presenter f
 - The Manager recognizes the updated StereoShutter editions when configuring DLSS 5.
 - StereoShutter restores monitor positions if they change when entering or leaving 3D Vision mode.
 
+For the three-screen walkthrough, open **Glasses → NVIDIA 3D Vision Surround · LightBoost → Show setup steps** on a compatible setup. The online guide includes the controls for configuring a new group and the steps for keeping one that already works. [English guide](https://www.stereoshutter.com/guide/#surround) · [Guía en español](https://www.stereoshutter.com/es/guide/#surround)
+
+## Previous release: 0.1.135
+
+This update was distributed through the Manager's updater.
+
+- Library search recognizes games in a “gog” folder at the root of another drive, including games with a separate launcher.
+- When you download a fix, the Manager checks only that fix’s files.
+- The Witcher 2: Enhanced Edition now offers its 3D fix on GOG and when you add `witcher2.exe` manually.
+- In **Explore fixes**, open the **⋯** menu to download a ZIP for supported public fixes.
+
 ## Previous release: 0.1.134
 
 - The tutorial guides you from choosing a game to selecting your screen or headset. The pictures help you identify your equipment, and you can go back without losing your game selection.
@@ -98,9 +109,9 @@ Engine DLL or fix archive. Each game fix has its own version and release notes.
 ## Getting started
 
 1. Extract the ZIP to a writable folder and keep its files together.
-2. Run `StereoShutterManager.exe`, find the installed game and read the fix’s instructions.
-3. Install a compatible fix with the game closed, then choose the 3D output.
-4. For shutter glasses, complete and save calibration before playing.
+2. Run `StereoShutterManager.exe` and follow the setup guide. Choose the game, then the screen or headset you will use.
+3. Read the game's instructions and install its compatible fix with the game closed. You can apply the chosen 3D output just to this game or make it the default for other compatible games.
+4. For shutter glasses, connect the emitter or adapter shown in the guide. Keep the factory timing or a saved profile when the guide recognizes it. If synchronization is needed, follow the test and save the result before playing.
 
 Components and game fixes download when requested. The application ZIP does not include games,
 a collection of fixes or a universal Engine. Public fixes and general configuration do not require
