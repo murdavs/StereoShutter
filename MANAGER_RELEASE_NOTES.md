@@ -1,11 +1,26 @@
-# StereoShutter Manager 0.1.136
+# StereoShutter Manager 0.1.141
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
-Its complete ZIP includes Public StereoShutter RC20 (0.18.111.220) and the updated ES/EN manuals.
-The separate standalone bundle 0.18.111.221 includes the same Public presenter for games, Player and Photos.
+The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
+Game components update separately. For a compatible game, open **3D components** on its page to check for updates.
+
+## What changed in 0.1.141
+
+- You can now use the Manager in Simplified Chinese.
+- Configure 3D shows the settings available for each game, with a short explanation under each one.
+- In supported games, AutoDepth reduces how far nearby objects pop out of the screen. It is off by default and needs automatic convergence.
+- The 3D guide lets you check for newly installed Steam games or add a game by choosing its .exe file.
+- The Manager recognises the new versions of the 3D engine and StereoShutter. Updates keep the edition you use with your glasses.
+
+### Also new since the previous GitHub release
+
+- Explore **Discover 3D games** by genre. Hover over Steam artwork to see screenshots and available trailers.
+- Return to your search and position in **My games**. The game page explains which 3D files need attention.
+- Use **Remove from library** to reset a game's Manager entry without deleting the game or its saves.
+- Guided troubleshooting includes more information about game detection and startup.
 
 ## What changed in 0.1.136
 

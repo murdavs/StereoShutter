@@ -6,8 +6,8 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.136-2ea44f)](MANAGER_RELEASE_NOTES.md)
-[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.221-2ea44f)](RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.141-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.222-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
 
@@ -20,11 +20,11 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.136](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.141](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
-[⬇️ Standalone StereoShutter 0.18.111.221](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [What’s new](WHATS_NEW.md) · [Changelog](CHANGELOG.md)
+[⬇️ Standalone StereoShutter 0.18.111.222](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [What’s new](WHATS_NEW.md) · [Changelog](CHANGELOG.md)
 
 [🌐 Website](https://www.stereoshutter.com) · <a href="https://discord.gg/J6dgWXhAPy"><img src="docs/icons/discord.svg" height="18" alt=""> Discord community</a> · [▶ YouTube](https://www.youtube.com/@stereoshutter) · <a href="https://ko-fi.com/stereoshutter"><img src="docs/icons/kofi.png" height="18" alt=""> Support on Ko-fi</a>
 
@@ -32,9 +32,11 @@
 
 **New here? Start with the Manager.** One download takes you from choosing a game to seeing the first 3D image on your own display. The [illustrated setup guide in English](https://www.stereoshutter.com/guide/) and [guía en español](https://www.stereoshutter.com/es/guide/) show the choices on screen.
 
-**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.221**. Its game executable reports **RC20 (0.18.111.220)**.
+**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.222**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**What's new for multi-monitor setups:** StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
+**New in the Manager** · Find newly installed Steam games from the 3D setup guide. You can also add a game by selecting its executable. **Configure 3D** explains the settings available for each game, including optional AutoDepth on supported titles. The interface now includes Simplified Chinese.
+
+**Multi-monitor setups** · StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
 
 [Manual EN](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf) · [Manual ES](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
 
@@ -61,12 +63,12 @@ Fixes download separately; neither application ZIP contains your games or a coll
 
 1. **Download and extract** `StereoShutterManager.zip` to a writable folder.
    Run `StereoShutterManager.exe` on Windows 10 or 11, 64-bit.
-2. **Choose a game** in the **3D setup guide**, which opens on first launch. If the game is missing from your library, use **Add game** and select its executable. Close the game before installing its fix and check the author's instructions for your edition.
+2. **Choose a game** in the **3D setup guide**, which opens on first launch. If the game is missing, choose **Check Steam** or **Add game (.exe)** and select its executable. Close the game before installing its fix and check the author's instructions for your edition.
 3. **Choose the picture of your screen or headset, then the output.** The guide shows which glasses, emitter or adapter your setup needs. Use **Back** to change the equipment while keeping your game selected.
 4. **Check synchronization if you use shutter glasses.** The Manager recognizes a verified factory timing on a certified NVIDIA monitor or a valid saved profile. If synchronization is missing, choose **Synchronize my glasses** and follow the bars on screen.
 5. **Save and play.** Choose **Use for this game only** or **Set as default for all games**. The default applies to compatible games and respects per-game choices. Choose **Start game** when setup is ready.
 
-To revisit the tutorial, open **Library → 3D setup guide**. You can also reach it through **Settings → 3D setup guide → Open tutorial**.
+To revisit the tutorial, open **Library → My games → 3D setup guide**. You can also reach it through **Settings → 3D setup guide → Open tutorial**.
 
 Manager downloads required components when requested. Keep its folder together;
 do not mix files from different application versions.
@@ -74,13 +76,17 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.136 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.141 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 
 Manager detects installed games from **Steam, Epic Games, GOG, Ubisoft Connect, EA App,
 Xbox PC, Battle.net, HoYoPlay, PURPLE and Gaijin** using local installation records.
 You can also select a game executable manually.
+
+In **Library → My games**, open **My library** and choose **3D available** to see installed games with an available fix. Choose **Installed on this PC** to include other detected games. Use **Discover 3D games** to explore the catalogue before installing a game.
+
+For a supported game, open its page and choose **Add 3D**. The Manager downloads the matching fix and components. If you need a manual ZIP, open **Discover 3D games → ⋯ → Download ZIP for manual installation…**. This option appears only for eligible public releases.
 
 Detection does not guarantee that a game has a compatible 3D fix.
 Xbox PC detection covers supported accessible installations, not cloud games or every Microsoft Store package.
@@ -135,10 +141,9 @@ Ray tracing, DLSS Super Resolution and DLSS Frame Generation work in supported g
 and fixes. Enable the game’s own Frame Generation where available; HAGS must be enabled for it.
 Not every title or graphics option has the same support.
 
-- **The Witcher 3: Wild Hunt (DirectX 12)** is our first Engine title.
-  Check its available version and instructions in Manager.
-- **Marvel’s Guardians of the Galaxy** is the next title in development.
-- **Star Wars Outlaws** is also in development.
+- **The Witcher 3: Wild Hunt (DirectX 12)** is available free in the Manager. Version **0.1.16** adds optional AutoDepth for close-ups.
+- **Marvel’s Guardians of the Galaxy (DirectX 12)** is available in the Manager for **Beta members and above**. [Watch in HSBS](https://youtu.be/o5SOav5gt_o) · [Watch in red/cyan anaglyph](https://youtu.be/JpB91iLjDSk) · 4K at 60 FPS.
+- **Star Wars Outlaws** is in development.
 
 Game-fix releases and updates are independent of the application versions.
 A preview video does not mean a fix is available to download.

@@ -1,5 +1,16 @@
 # What's new in StereoShutter
 
+## Manager 0.1.141 and Standalone Public 0.18.111.222
+
+**New in the Manager** · Find newly installed Steam games from the 3D setup guide. You can also add a game by selecting its executable. **Configure 3D** explains the settings available for each game, including optional AutoDepth on supported titles. The interface now includes Simplified Chinese.
+
+In compatible games running at 60 stereo pairs per second, StereoShutter can pick up a late pair within the same cycle. This gives both eyes a chance to see the new frame without waiting another full cycle.
+
+- **The Witcher 3: Wild Hunt (DirectX 12)** is available free in the Manager. Version **0.1.16** adds optional AutoDepth for close-ups.
+- **Marvel’s Guardians of the Galaxy (DirectX 12)** is available in the Manager for **Beta members and above**. [Watch in HSBS](https://youtu.be/o5SOav5gt_o) · [Watch in red/cyan anaglyph](https://youtu.be/JpB91iLjDSk) · 4K at 60 FPS.
+
+[Manager release notes](MANAGER_RELEASE_NOTES.md) · [Standalone release notes](RELEASE_NOTES.md)
+
 ## Manager 0.1.136 and Standalone 0.18.111.221
 
 - **Three-screen NVIDIA 3D Vision Surround.** Open **Glasses** to check a compatible three-monitor setup. The guide shows how to order the displays and choose a refresh rate they share. If all three already work in 3D, you can start playing with your existing setup. [Surround guide](https://www.stereoshutter.com/guide/#surround)

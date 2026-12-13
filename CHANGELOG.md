@@ -1,5 +1,17 @@
 # Changes
 
+## Manager 0.1.141 and StereoShutter Standalone Public 0.18.111.222 — 2026-12-13
+
+- You can now use the Manager in Simplified Chinese.
+- Configure 3D shows the settings available for each game, with a short explanation under each one.
+- In supported games, AutoDepth reduces how far nearby objects pop out of the screen. It is off by default and needs automatic convergence.
+- The 3D guide lets you check for newly installed Steam games or add a game by choosing its .exe file.
+- The Manager recognises the new versions of the 3D engine and StereoShutter. Updates keep the edition you use with your glasses.
+- In compatible games running at 60 stereo pairs per second, StereoShutter can pick up a late pair within the same cycle. This gives both eyes a chance to see the new frame without waiting another full cycle.
+- The standalone package includes the NVIDIA setup assistant, Player 1.0.4 and Photos 1.0.3.
+
+[Manager release notes](MANAGER_RELEASE_NOTES.md) · [Standalone release notes](RELEASE_NOTES.md)
+
 ## Manager 0.1.136 and StereoShutter Standalone 0.18.111.221 — 2026-12-03
 
 - Manager's **Glasses** page detects compatible three-monitor NVIDIA 3D Vision Surround setups. It explains how to arrange the displays, choose a common refresh rate and decide whether to prepare LightBoost. Existing working groups can be used as they are.

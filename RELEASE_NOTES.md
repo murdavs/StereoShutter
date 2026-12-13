@@ -1,6 +1,12 @@
-# StereoShutter Standalone 0.18.111.221
+# StereoShutter Standalone Public 0.18.111.222
 
-The Public package is **0.18.111.221**. Its presenter identifies itself as **RC20 (0.18.111.220)** in the executable. Games, StereoShutter Player and StereoShutter Photos all receive the updated presenter. [Download Standalone](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Checksums for this release](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.136/SHA256SUMS.txt)
+[Download Standalone](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter.zip) · [Checksums](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/SHA256SUMS.txt)
+
+In compatible games running at 60 stereo pairs per second, StereoShutter can pick up a late pair within the same cycle. This gives both eyes a chance to see the new frame without waiting another full cycle.
+
+Games, Player 1.0.4 and Photos 1.0.3 use the same Public presenter. The executable still reports **RC20 (0.18.111.220)**. The package version identifies the update. The NVIDIA setup assistant opens with `StereoShutter_Setup.exe`.
+
+For an existing game, use **Manager 0.1.141 → Library → game → 3D components → Update in this game** when offered. This keeps your current edition and settings.
 
 ### Monitor layout and Surround
 
