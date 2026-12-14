@@ -1,4 +1,4 @@
-# StereoShutter Manager 0.1.141
+# StereoShutter Manager 0.1.143
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
@@ -6,6 +6,12 @@ Manager is a free Windows 10/11 x64 application for finding installed games, man
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **3D components** on its page to check for updates.
+
+## What changed in 0.1.143
+
+- The Manager finds more GOG installations of Guardians of the Galaxy and recognises more saved NVIDIA glasses profiles.
+- Fixed three geo-11 download links and clarified which file to select for Trine Enchanted Edition.
+- With compatible DirectX 12 fixes, the Manager warns you if the game stops sending frames at startup.
 
 ## What changed in 0.1.141
 

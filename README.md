@@ -6,7 +6,7 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.141-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.143-2ea44f)](MANAGER_RELEASE_NOTES.md)
 [![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.222-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
@@ -20,7 +20,7 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.141](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.143](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
@@ -34,11 +34,11 @@
 
 **Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.222**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**New in the Manager** · Find newly installed Steam games from the 3D setup guide. You can also add a game by selecting its executable. **Configure 3D** explains the settings available for each game, including optional AutoDepth on supported titles. The interface now includes Simplified Chinese.
+**New in the Manager** · The Manager is better at finding games and recognising saved NVIDIA glasses profiles. Compatible DirectX 12 fixes can also flag a frozen image at startup.
 
 **Multi-monitor setups** · StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
 
-[Manual EN](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf) · [Manual ES](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
+[Manual EN](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_EN.pdf) · [Manual ES](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_ES.pdf) · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
 
 [🧩 Get started](#get-started-with-manager) · [Applications](#what-each-application-does) · [🕶️ Your display](#your-display-and-glasses) · [🎮 Games](#games-and-fixes) · [☀️ HDR, films and photos](#hdr-films-and-photos) · [📖 Manuals](#manuals-and-help)
 
@@ -76,7 +76,7 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.141 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.143 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 

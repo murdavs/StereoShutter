@@ -6,7 +6,7 @@ In compatible games running at 60 stereo pairs per second, StereoShutter can pic
 
 Games, Player 1.0.4 and Photos 1.0.3 use the same Public presenter. The executable still reports **RC20 (0.18.111.220)**. The package version identifies the update. The NVIDIA setup assistant opens with `StereoShutter_Setup.exe`.
 
-For an existing game, use **Manager 0.1.141 → Library → game → 3D components → Update in this game** when offered. This keeps your current edition and settings.
+For an existing game, use **Manager 0.1.143 → Library → game → 3D components → Update in this game** when offered. This keeps your current edition and settings.
 
 ### Monitor layout and Surround
 
@@ -21,7 +21,7 @@ For an existing game, use **Manager 0.1.141 → Library → game → 3D componen
 | **StereoShutter Player** | Player 1.0.4 for stereoscopic video. |
 | **StereoShutter Photos** | Photos 1.0.3 for stereoscopic pictures. |
 
-The ZIP includes English and Spanish PDF manuals. For game discovery, fix installation and managed updates, download the separate Manager. [English manual](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_EN.pdf) · [Manual en español](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter_Manual_ES.pdf) · [Manager release notes](MANAGER_RELEASE_NOTES.md)
+The ZIP includes English and Spanish PDF manuals. For game discovery, fix installation and managed updates, download the separate Manager. [English manual](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_EN.pdf) · [Manual en español](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_ES.pdf) · [Manager release notes](MANAGER_RELEASE_NOTES.md)
 
 ## Previous release · StereoShutter 0.18.111.209 + Manager 0.1.116
 

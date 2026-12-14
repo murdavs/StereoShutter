@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.143 — 2026-12-14
+
+- The Manager finds more GOG installations of Guardians of the Galaxy and recognises more saved NVIDIA glasses profiles.
+- Fixed three geo-11 download links and clarified which file to select for Trine Enchanted Edition.
+- With compatible DirectX 12 fixes, the Manager warns you if the game stops sending frames at startup.
+
 ## Manager 0.1.141 and StereoShutter Standalone Public 0.18.111.222 — 2026-12-13
 
 - You can now use the Manager in Simplified Chinese.

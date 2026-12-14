@@ -1,5 +1,9 @@
 # What's new in StereoShutter
 
+## Manager 0.1.143
+
+The Manager is better at finding games and recognising saved NVIDIA glasses profiles. Compatible DirectX 12 fixes can also flag a frozen image at startup.
+
 ## Manager 0.1.141 and Standalone Public 0.18.111.222
 
 **New in the Manager** · Find newly installed Steam games from the 3D setup guide. You can also add a game by selecting its executable. **Configure 3D** explains the settings available for each game, including optional AutoDepth on supported titles. The interface now includes Simplified Chinese.
