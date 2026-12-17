@@ -1,11 +1,19 @@
-# StereoShutter Manager 0.1.143
+# StereoShutter Manager 0.1.155
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
-Game components update separately. For a compatible game, open **3D components** on its page to check for updates.
+Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.155
+
+- Scan a drive or folder from **Library**. The Manager now finds more games on Epic.
+- Fixed duplicate entries and lost installation status after GEO-11 rescans, plus a setup issue with Samsung Bluetooth glasses.
+- **The Witcher 3 DX12** · Free fix **0.1.17** adds support for the RTSS overlay, ReShade and RenoDX in 3D.
+
+**StereoShutter 0.18.111.226** is available per game in **Components and updates**.
 
 ## What changed in 0.1.143
 

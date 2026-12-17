@@ -1,5 +1,13 @@
 # Changes
 
+## Manager 0.1.155 — 2026-12-17
+
+- Scan a drive or folder from **Library**. The Manager now finds more games on Epic.
+- Fixed duplicate entries and lost installation status after GEO-11 rescans, plus a setup issue with Samsung Bluetooth glasses.
+- **The Witcher 3 DX12** · Free fix **0.1.17** adds support for the RTSS overlay, ReShade and RenoDX in 3D.
+
+**StereoShutter 0.18.111.226** is available per game in **Components and updates**.
+
 ## Manager 0.1.143 — 2026-12-14
 
 - The Manager finds more GOG installations of Guardians of the Galaxy and recognises more saved NVIDIA glasses profiles.
