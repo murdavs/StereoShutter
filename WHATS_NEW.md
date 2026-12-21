@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.162 and Standalone Public 0.18.111.228
+
+**Manager** · Minor adjustments to game pages and DirectX 11 game detection. **Steri (beta)** is available to members on the **Beta tier and above**.
+
+**Standalone Public 0.18.111.228** includes the updated StereoShutter and Feedback tools for games, Player and Photos. With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
+
 ## Manager 0.1.155
 
 - Scan a drive or folder from **Library**. The Manager now finds more games on Epic.

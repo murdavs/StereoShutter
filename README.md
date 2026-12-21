@@ -6,8 +6,8 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.155-2ea44f)](MANAGER_RELEASE_NOTES.md)
-[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.222-2ea44f)](RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.162-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.228-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
 
@@ -20,11 +20,11 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.155](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.162](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
-[⬇️ Standalone StereoShutter 0.18.111.222](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [What’s new](WHATS_NEW.md) · [Changelog](CHANGELOG.md)
+[⬇️ Standalone StereoShutter 0.18.111.228](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip) · [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [What’s new](WHATS_NEW.md) · [Changelog](CHANGELOG.md)
 
 [🌐 Website](https://www.stereoshutter.com) · <a href="https://discord.gg/J6dgWXhAPy"><img src="docs/icons/discord.svg" height="18" alt=""> Discord community</a> · [▶ YouTube](https://www.youtube.com/@stereoshutter) · <a href="https://ko-fi.com/stereoshutter"><img src="docs/icons/kofi.png" height="18" alt=""> Support on Ko-fi</a>
 
@@ -32,9 +32,11 @@
 
 **New here? Start with the Manager.** One download takes you from choosing a game to seeing the first 3D image on your own display. The [illustrated setup guide in English](https://www.stereoshutter.com/guide/) and [guía en español](https://www.stereoshutter.com/es/guide/) show the choices on screen.
 
-**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.222**. Its game executable reports **RC20 (0.18.111.220)**.
+**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.228**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**New in the Manager** · Scan a drive or folder, find more Epic games and keep GEO-11 installations listed after rescanning. **The Witcher 3 DX12** now supports the RTSS overlay, ReShade and RenoDX in 3D with the free fix.
+**New in the Manager** · Minor adjustments to game pages and DirectX 11 game detection. **Steri (beta)** is available to members on the **Beta tier and above**.
+
+**Standalone Public** · With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
 
 **Multi-monitor setups** · StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
 
@@ -76,7 +78,7 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.155 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.162 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 
