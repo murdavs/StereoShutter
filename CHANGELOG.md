@@ -1,5 +1,17 @@
 # Changes
 
+## Manager 0.1.164 — 2026-12-22
+
+- Steam games with guide-only fixes now appear as installed when the Manager finds them.
+- Open the author’s instructions directly from your library.
+- The Manager keeps more of your settings when you update a compatible fix.
+
+## Manager 0.1.163 — 2026-12-21
+
+- Link an unrecognized game to the catalogue and keep the link when you scan again.
+- Sort **My games** and filter by genre.
+- Ask **Steri (beta)** to help install a fix, choose a 3D output or set up your headset.
+
 ## Manager 0.1.162 and Standalone Public 0.18.111.228 — 2026-12-21
 
 - **Manager** · Minor adjustments to game pages and DirectX 11 game detection.

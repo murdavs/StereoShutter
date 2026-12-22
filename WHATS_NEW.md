@@ -1,5 +1,17 @@
 # What's new in StereoShutter
 
+## Manager 0.1.164
+
+The Manager now detects installed Steam games even when only a guide is available. You can open the author’s instructions directly from your library.
+
+## Manager 0.1.163
+
+- Link an unrecognized game to the catalogue and keep the link when you scan again.
+- Sort **My games** and filter by genre.
+- Ask **Steri (beta)** to help install a fix, choose a 3D output or set up your headset.
+
+**Steri (beta)** is available to members on the **Beta tier and above**.
+
 ## Manager 0.1.162 and Standalone Public 0.18.111.228
 
 **Manager** · Minor adjustments to game pages and DirectX 11 game detection. **Steri (beta)** is available to members on the **Beta tier and above**.

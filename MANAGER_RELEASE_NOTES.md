@@ -1,4 +1,4 @@
-# StereoShutter Manager 0.1.162
+# StereoShutter Manager 0.1.164
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
@@ -7,11 +7,23 @@ stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter P
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
 
+## What changed in 0.1.164
+
+- Steam games with guide-only fixes now appear as installed when the Manager finds them.
+- Open the author’s instructions directly from your library.
+- The Manager keeps more of your settings when you update a compatible fix.
+
+## What changed in 0.1.163
+
+- Link an unrecognized game to the catalogue and keep the link when you scan again.
+- Sort **My games** and filter by genre.
+- Ask **Steri (beta)** to help install a fix, choose a 3D output or set up your headset.
+
+**Steri (beta)** is available to members on the **Beta tier and above**.
+
 ## What changed in 0.1.162
 
 - Minor adjustments to game pages and DirectX 11 game detection.
-
-**Steri (beta)** is available to members on the **Beta tier and above**.
 
 ## What changed in 0.1.155
 
