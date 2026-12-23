@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.165 — 2026-12-23
+
+- Scan your library without signing in. The 3D catalogue loads automatically.
+- Improved glasses calibration and fixed 3D output selection in DirectX 11.
+- You can uninstall 3D from each game’s details page.
+
 ## Manager 0.1.164 — 2026-12-22
 
 - Steam games with guide-only fixes now appear as installed when the Manager finds them.

@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.165
+
+- Scan your library without signing in. The 3D catalogue loads automatically.
+- Improved glasses calibration and fixed 3D output selection in DirectX 11.
+- You can uninstall 3D from each game’s details page.
+
 ## Manager 0.1.164
 
 The Manager now detects installed Steam games even when only a guide is available. You can open the author’s instructions directly from your library.
