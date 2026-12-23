@@ -1,5 +1,15 @@
 # What's new in StereoShutter
 
+## Manager 0.1.166
+
+- The tutorial guides you through setting up your glasses and playing your first game in 3D.
+- You can save your preferred 3D output for compatible games.
+- If a fix installation, update or removal is interrupted, the Manager tries to restore the previous state on startup.
+
+## Photos 1.0.4
+
+To hide the file name and photo details when browsing, turn off **Screen → Show photo info**. Press **I** to see them on demand.
+
 ## Manager 0.1.165
 
 - Scan your library without signing in. The 3D catalogue loads automatically.

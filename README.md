@@ -6,10 +6,10 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.165-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.166-2ea44f)](MANAGER_RELEASE_NOTES.md)
 [![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.228-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
-[![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
+[![Photos](https://img.shields.io/badge/Photos-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
 
 [![Latest release](https://img.shields.io/github/v/release/murdavs/StereoShutter?label=release&color=2ea44f)](https://github.com/murdavs/StereoShutter/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/murdavs/StereoShutter/total?color=2ea44f)](https://github.com/murdavs/StereoShutter/releases)
@@ -20,7 +20,7 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.165](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.166](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
@@ -32,9 +32,9 @@
 
 **New here? Start with the Manager.** One download takes you from choosing a game to seeing the first 3D image on your own display. The [illustrated setup guide in English](https://www.stereoshutter.com/guide/) and [guía en español](https://www.stereoshutter.com/es/guide/) show the choices on screen.
 
-**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.3** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.228**. Its game executable reports **RC20 (0.18.111.220)**.
+**Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.4** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.228**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**New in the Manager** · You can scan your library without signing in. The 3D catalogue loads automatically, and you can uninstall 3D from each game’s details page. **Steri (beta)** is available to members on the **Beta tier and above**.
+**New in the Manager** · Set up your glasses step by step and save your preferred 3D output for compatible games. If a fix installation, update or removal is interrupted, the Manager tries to restore the previous state on startup. **Steri (beta)** is available to members on the **Beta tier and above**.
 
 **Standalone Public** · With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
 
@@ -78,7 +78,7 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.165 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.166 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 
@@ -169,7 +169,7 @@ contrast and colour. Use SDR for legacy LightBoost and NVIDIA Surround setups.
 
 - **Player 1.0.4:** SBS and Top-Bottom videos, unencrypted Blu-ray 3D and compatible browser-video capture.
   Requires **VLC 3, 64-bit**, installed separately; VLC 4 is not supported.
-- **Photos 1.0.3:** MPO camera photos, JPS, SBS and Top-Bottom pictures, slideshow, zoom and depth controls.
+- **Photos 1.0.4:** MPO camera photos, JPS, SBS and Top-Bottom pictures, slideshow, zoom and depth controls.
 - **Game photos:** `Ctrl+Alt+P` saves stereoscopic screenshots in SBS, HDR or red-cyan anaglyph formats.
   These are photographs, not video recording.
 

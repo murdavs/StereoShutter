@@ -1,14 +1,18 @@
 # StereoShutter Standalone Public 0.18.111.228
 
-[Download Standalone](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.165/StereoShutter.zip) · [Checksums](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.165/SHA256SUMS.txt)
+[Download Standalone](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.166/StereoShutter.zip) · [Checksums](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.166/SHA256SUMS.txt)
 
 With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
 
 The Public edition includes the updated Feedback tool in all three folders. It does not include video recording.
 
-Games, Player 1.0.4 and Photos 1.0.3 use the same Public presenter. The executable still reports **RC20 (0.18.111.220)**. The package version identifies the update. The NVIDIA setup assistant opens with `StereoShutter_Setup.exe`.
+Games, Player 1.0.4 and Photos 1.0.4 use the same Public presenter. The executable still reports **RC20 (0.18.111.220)**. The package version identifies the update. The NVIDIA setup assistant opens with `StereoShutter_Setup.exe`.
 
-For an existing game, use **Manager 0.1.165 → Library → game → Components and updates → Update in this game** when offered. This keeps your current edition and settings.
+For an existing game, use **Manager 0.1.166 → Library → game → Components and updates → Update in this game** when offered. This keeps your current edition and settings.
+
+### Photos 1.0.4
+
+To hide the file name and photo details when browsing, turn off **Screen → Show photo info**. Press **I** to see them on demand.
 
 ### Monitor layout and Surround
 
@@ -21,7 +25,7 @@ For an existing game, use **Manager 0.1.165 → Library → game → Components 
 |---|---|
 | **StereoShutter** | Public presenter for games, setup and test utilities, Feedback, 32-bit and 64-bit geo-11 hosts, and the Surround utilities `StereoShutter_LightBoost_Surround_Setup.exe` and `StereoShutter_LightBoost_Surround_Undo.exe`. |
 | **StereoShutter Player** | Player 1.0.4 for stereoscopic video. |
-| **StereoShutter Photos** | Photos 1.0.3 for stereoscopic pictures. |
+| **StereoShutter Photos** | Photos 1.0.4 for stereoscopic pictures. |
 
 The ZIP includes English and Spanish PDF manuals. For game discovery, fix installation and managed updates, download the separate Manager. [English manual](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_EN.pdf) · [Manual en español](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_ES.pdf) · [Manager release notes](MANAGER_RELEASE_NOTES.md)
 
@@ -35,7 +39,7 @@ The ZIP includes English and Spanish PDF manuals. For game discovery, fix instal
 |---|---|
 | **StereoShutter** | **StereoShutter 0.18.111.209**, for games, with its tools: the glasses setup assistant, the pattern test, the geo-11 setup, the LightBoost tools and **StereoShutter_Feedback** to report a problem. |
 | **StereoShutter Player** | **StereoShutter Player 1.0.4**, the 3D video player: SBS and top/bottom videos, unencrypted Blu-ray 3D and browser video. |
-| **StereoShutter Photos** | **StereoShutter Photos 1.0.3**, the 3D photo viewer: 3D camera photos (MPO), JPS, side-by-side pictures, with three sample photos. |
+| **StereoShutter Photos** | **StereoShutter Photos 1.0.4**, the 3D photo viewer: 3D camera photos (MPO), JPS, side-by-side pictures, with three sample photos. |
 
 Each one comes with its **illustrated manual in English and Spanish** (PDF).
 
