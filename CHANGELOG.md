@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.167 — 2026-12-24
+
+- You can browse the 3D game catalogue offline.
+- If a download is interrupted, you can retry it without closing the Manager.
+- The tutorial keeps your saved 3D output if you cancel glasses synchronization.
+
 ## Manager 0.1.166 — 2026-12-23
 
 - The tutorial guides you through setting up your glasses and playing your first game in 3D.
