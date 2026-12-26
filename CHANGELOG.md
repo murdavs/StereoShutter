@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.168 — 2026-12-26
+
+- A problem retrying the catalogue connection in the tutorial has been fixed.
+- The Manager checks the display and refresh rate again before applying the 3D output.
+- Recovery after an interrupted installation has been improved. The Manager tells you when a review is needed.
+
 ## Manager 0.1.167 — 2026-12-24
 
 - You can browse the 3D game catalogue offline.

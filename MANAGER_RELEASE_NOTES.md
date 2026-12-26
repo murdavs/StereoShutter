@@ -1,4 +1,4 @@
-# StereoShutter Manager 0.1.167
+# StereoShutter Manager 0.1.168
 
 [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
@@ -6,6 +6,12 @@ Manager is a free Windows 10/11 x64 application for finding installed games, man
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.168
+
+- A problem retrying the catalogue connection in the tutorial has been fixed.
+- The Manager checks the display and refresh rate again before applying the 3D output.
+- Recovery after an interrupted installation has been improved. The Manager tells you when a review is needed.
 
 ## What changed in 0.1.167
 

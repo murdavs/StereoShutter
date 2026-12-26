@@ -8,7 +8,7 @@ The Public edition includes the updated Feedback tool in all three folders. It d
 
 Games, Player 1.0.4 and Photos 1.0.4 use the same Public presenter. The executable still reports **RC20 (0.18.111.220)**. The package version identifies the update. The NVIDIA setup assistant opens with `StereoShutter_Setup.exe`.
 
-For an existing game, use **Manager 0.1.167 → Library → game → Components and updates → Update in this game** when offered. This keeps your current edition and settings.
+For an existing game, use **Manager 0.1.168 → Library → game → Components and updates → Update in this game** when offered. This keeps your current edition and settings.
 
 ### Photos 1.0.4
 
