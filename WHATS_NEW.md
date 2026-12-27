@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.169
+
+- You can set up NVIDIA and Windows for 3D glasses and restore your previous settings at any time.
+- Steri guides you through 3D setup and explains how to mark an issue while playing.
+- The Manager detects existing 3D installations more reliably and fixes several issues when updating fixes.
+
 ## Manager 0.1.168
 
 - A problem retrying the catalogue connection in the tutorial has been fixed.
