@@ -1,5 +1,9 @@
 # Changes
 
+## Manager 0.1.169.2 — 2026-12-27
+
+- Fixed issues installing 3D in Cyberpunk 2077 and starting some DirectX 11 games.
+
 ## Manager 0.1.169.1 — 2026-12-27
 
 - Accessibility improvements and minor fixes.

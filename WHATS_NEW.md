@@ -1,5 +1,9 @@
 # What's new in StereoShutter
 
+## Manager 0.1.169.2
+
+- Fixed issues installing 3D in Cyberpunk 2077 and starting some DirectX 11 games.
+
 ## Manager 0.1.169.1
 
 - Accessibility improvements and minor fixes.
