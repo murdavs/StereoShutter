@@ -144,7 +144,7 @@ and fixes. Enable the game’s own Frame Generation where available; HAGS must b
 Not every title or graphics option has the same support.
 
 - **The Witcher 3: Wild Hunt (DirectX 12)** is available free in the Manager. Version **0.1.16** adds optional AutoDepth for close-ups.
-- **Marvel’s Guardians of the Galaxy (DirectX 12)** is available in the Manager for **Beta members and above**. [Watch in HSBS](https://youtu.be/o5SOav5gt_o) · [Watch in red/cyan anaglyph](https://youtu.be/JpB91iLjDSk) · 4K at 60 FPS.
+- The 3D fix for **[Marvel’s Guardians of the Galaxy (DirectX 12)](https://www.stereoshutter.com/games/guardians-of-the-galaxy/)** is free in StereoShutter Manager. No account or subscription is required. You need your own copy of the game on Steam or the Epic Games Store. [Watch in HSBS](https://youtu.be/o5SOav5gt_o) · [Watch in red/cyan anaglyph](https://youtu.be/JpB91iLjDSk) · 4K at 60 FPS.
 - **Star Wars Outlaws** is in development.
 
 Game-fix releases and updates are independent of the application versions.
