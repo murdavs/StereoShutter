@@ -1,5 +1,9 @@
 # Changes
 
+## Manager 0.1.169.1 — 2026-12-27
+
+- Accessibility improvements and minor fixes.
+
 ## Manager 0.1.169 — 2026-12-27
 
 - You can set up NVIDIA and Windows for 3D glasses and restore your previous settings at any time.

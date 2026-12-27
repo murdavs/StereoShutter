@@ -1,5 +1,9 @@
 # What's new in StereoShutter
 
+## Manager 0.1.169.1
+
+- Accessibility improvements and minor fixes.
+
 ## Manager 0.1.169
 
 - You can set up NVIDIA and Windows for 3D glasses and restore your previous settings at any time.
