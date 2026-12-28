@@ -1,11 +1,15 @@
-# StereoShutter Manager 0.1.169.2
+# StereoShutter Manager 0.1.170
 
-[Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
+[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.170/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.170
+
+- You can now play Cyberpunk 2077 in 3D for free without an account. You can choose the resolution per eye and adjust frame generation in the Manager.
 
 ## What changed in 0.1.169.2
 

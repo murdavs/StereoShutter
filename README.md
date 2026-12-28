@@ -6,7 +6,7 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.169.2-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.170-2ea44f)](MANAGER_RELEASE_NOTES.md)
 [![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.228-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
@@ -20,7 +20,7 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.169.2](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.170](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.170/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
@@ -34,13 +34,13 @@
 
 **Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.4** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.228**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**New in the Manager** · Fixed issues installing 3D in Cyberpunk 2077 and starting some DirectX 11 games. **Steri (beta)** is available to members on the **Beta tier and above**.
+**New in the Manager** · You can now play Cyberpunk 2077 in 3D for free without an account. You can choose the resolution per eye and adjust frame generation in the Manager. **Steri (beta)** is available to members on the **Beta tier and above**.
 
 **Standalone Public** · With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
 
 **Multi-monitor setups** · StereoShutter restores your desktop layout if the same monitors change position when entering or leaving NVIDIA 3D Vision. For three certified screens, the Manager now guides you through NVIDIA Surround and shows when LightBoost needs preparation. [See the three-screen setup](https://www.stereoshutter.com/guide/#surround).
 
-[Manual EN](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_EN.pdf) · [Manual ES](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.141/StereoShutter_Manual_ES.pdf) · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
+The Manager ZIP includes the current English and Spanish PDF manuals for StereoShutter Public 0.18.111.230. · [Download checksums](https://github.com/murdavs/StereoShutter/releases/latest/download/SHA256SUMS.txt)
 
 [🧩 Get started](#get-started-with-manager) · [Applications](#what-each-application-does) · [🕶️ Your display](#your-display-and-glasses) · [🎮 Games](#games-and-fixes) · [☀️ HDR, films and photos](#hdr-films-and-photos) · [📖 Manuals](#manuals-and-help)
 
@@ -78,7 +78,7 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.169.2 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.170 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 
@@ -140,9 +140,10 @@ We develop and test its fixes game by game, focusing on modern AAA titles,
 including their effects, menus and interface depth.
 
 Ray tracing, DLSS Super Resolution and DLSS Frame Generation work in supported games
-and fixes. Enable the game’s own Frame Generation where available; HAGS must be enabled for it.
+and fixes. We recommend keeping hardware-accelerated GPU scheduling (HAGS) on in Windows. DLSS Frame Generation requires it. Restart Windows if you change HAGS.
 Not every title or graphics option has the same support.
 
+- **[Cyberpunk 2077 (DirectX 12)](docs/CYBERPUNK_2077.md)** supports native stereo 3D on Steam and GOG. Open the game in 2D once, save your settings and quit. Select **Add 3D** in the Manager to install the free fix. [Guía en español](docs/CYBERPUNK_2077_ES.md)
 - **The Witcher 3: Wild Hunt (DirectX 12)** is available free in the Manager. Version **0.1.16** adds optional AutoDepth for close-ups.
 - The 3D fix for **[Marvel’s Guardians of the Galaxy (DirectX 12)](https://www.stereoshutter.com/games/guardians-of-the-galaxy/)** is free in StereoShutter Manager. No account or subscription is required. You need your own copy of the game on Steam or the Epic Games Store. [Watch in HSBS](https://youtu.be/o5SOav5gt_o) · [Watch in red/cyan anaglyph](https://youtu.be/JpB91iLjDSk) · 4K at 60 FPS.
 - **Star Wars Outlaws** is in development.
@@ -210,7 +211,7 @@ With Windows hardware-accelerated GPU scheduling (HAGS) enabled, the game's **Gr
 
 | Guide | English | Español |
 |---|---|---|
-| StereoShutter | [PDF](docs/StereoShutter_Manual_EN.pdf) | [PDF](docs/StereoShutter_Manual_ES.pdf) |
+| StereoShutter Standalone | [PDF](docs/StereoShutter_Manual_EN.pdf) | [PDF](docs/StereoShutter_Manual_ES.pdf) |
 | Player | [PDF](docs/StereoShutter_Player_Manual_EN.pdf) | [PDF](docs/StereoShutter_Player_Manual_ES.pdf) |
 | Photos | [PDF](docs/StereoShutter_Photos_Manual_EN.pdf) | [PDF](docs/StereoShutter_Photos_Manual_ES.pdf) |
 | Manager setup | [Illustrated guide](https://www.stereoshutter.com/guide/) | [Guía ilustrada](https://www.stereoshutter.com/es/guide/) |

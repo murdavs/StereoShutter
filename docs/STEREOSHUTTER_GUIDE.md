@@ -6,7 +6,7 @@
 
 **3D games, 3D films, Blu-ray 3D and 3D photos with your NVIDIA 3D Vision glasses, and now with Samsung SSG-5100GB TV glasses too (experimental).<br>OLED at 240 / 360 Hz with optional HDR output; 3D Vision monitors with LightBoost, including NVIDIA Surround.**
 
-[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.221-2ea44f)](#documentation-and-licence)
+[![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.228-2ea44f)](#documentation-and-licence)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.3-2ea44f)](#stereoshutter-photos)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-31363B?logo=windows&logoColor=76B900)
@@ -17,11 +17,11 @@
 
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Standalone 0.18.111.221](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip)
+### [⬇️ Download StereoShutter Standalone 0.18.111.228](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutter.zip)
 
 [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [Changelog](../CHANGELOG.md) · [Discord community](https://discord.gg/J6dgWXhAPy) — optional help and discussion; no Discord account is needed to download.
 
-**StereoShutter Manager 0.1.136 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/latest/download/StereoShutterManager.zip) · [Project overview](../README.md)
+**StereoShutter Manager 0.1.170 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.170/StereoShutterManager.zip) · [Project overview](../README.md)
 
 [Highlights](#highlights) · [🧩 Manager](#stereoshutter-manager) · [🎮 Games](#games) · [⚠️ Multiplayer safety](#multiplayer-and-anti-cheat) · [Quick start](#quick-start) · [📺 Samsung glasses](#samsung-ssg-5100gb-glasses) · [Tools](#the-tools) · [🎬 Player](#stereoshutter-player) · [📷 Photos](#stereoshutter-photos) · [📸 3D photos of games](#3d-photos-of-games) · [Monitors](#monitors) · [Display modes](#display-modes) · [Stability](#game-pacing-and-automatic-stability) · [HDR](#hdr-input-and-output) · [Reporting a problem](#reporting-a-problem) · [FAQ](#faq) · [Credits](#acknowledgements) · [📖 Manuals](#documentation-and-licence)
 
@@ -47,7 +47,7 @@ StereoShutter, the Player and Photos each come with an **illustrated manual in E
 - 📺 **Samsung SSG-5100GB glasses (experimental):** over Bluetooth with a TP-Link UB500 USB adapter, on an OLED monitor at 240 or 360 Hz, with no NVIDIA emitter; one general glasses profile for every game. [More](#samsung-ssg-5100gb-glasses)
 - 🎮 **DirectX 12 games in geometric 3D:** StereoShutter Engine fixes, with ray tracing, DLSS Super Resolution and DLSS Frame Generation in both eyes. Game fixes, starting with The Witcher 3, have separate releases and are not part of this ZIP. [More](#directx-12-stereoshutter-engine)
 - 🕶️ **Steadier glasses:** after a hitch of the computer, or when another window comes in front, a short neutral moment instead of a picture in the wrong eye; a refresh that Windows counts twice no longer restarts the glasses' timing; less work for the graphics card at 60 cycles a second. [More](#game-pacing-and-automatic-stability)
-- 🛡️ **Hardware-accelerated GPU scheduling (HAGS) works:** With HAGS enabled, the game’s graphics-priority setting controls whether StereoShutter requests elevated scheduling. [More](#2-nvidia-and-windows-settings)
+- 🛡️ **Keep hardware-accelerated GPU scheduling (HAGS) on.** DLSS Frame Generation requires it. You can play in 3D without frame generation if you turn HAGS off. Restart Windows after changing HAGS. With HAGS enabled, the game’s graphics-priority setting controls whether StereoShutter requests elevated scheduling. [More](#2-nvidia-and-windows-settings)
 - 🎯 **The automatic queue goes up without restarting the picture, and comes down again** after 10 minutes of calm play.
 - ☀️ **Bright-area limit for OLED monitors** with HDR and the black refresh: large very bright areas no longer make the monitor's own brightness limiter flicker (**Ctrl+Alt+End**, **Ctrl+Alt+Home**). [More](#hdr-input-and-output)
 - 📸 **3D photos of games:** **Ctrl+Alt+P** saves the game's picture as a side-by-side JPG, an HDR JPEG XR or a red-cyan anaglyph. [More](#3d-photos-of-games)
@@ -140,7 +140,9 @@ Step by step: the NVIDIA and Windows settings, setting up the glasses, games wit
 
 When something goes wrong, **StereoShutter_Feedback** records one game session into a single file of at most 5 MB, ready to send by e-mail.
 
-[StereoShutter manual (EN)](StereoShutter_Manual_EN.pdf) · [Manual de StereoShutter (ES)](StereoShutter_Manual_ES.pdf)
+The Manager ZIP includes the current English and Spanish manuals for StereoShutter Public 0.18.111.230.
+
+[StereoShutter standalone manual (EN)](StereoShutter_Manual_EN.pdf) · [Manual de StereoShutter (ES)](StereoShutter_Manual_ES.pdf)
 
 </td>
 </tr>
@@ -157,7 +159,7 @@ When something goes wrong, **StereoShutter_Feedback** records one game session i
 
 ## StereoShutter Manager
 
-**StereoShutter Manager 0.1.136** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
+**StereoShutter Manager 0.1.170** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
 
 - 🔎 **It finds your installed games** and shows which ones have a 3D fix: community **geo-11 fixes published on HelixMod**, with each author's instructions and credits, and **StereoShutter Engine fixes** for supported DirectX 9 and DirectX 12 games.
 - 📦 **It installs, updates and removes a fix,** and keeps a copy of what it changes, so that the game can go back to how it was.
@@ -203,7 +205,8 @@ This setup by hand is for **DirectX 11 / geo-11**. **Player and Photos do not ne
 
 - **Ray tracing, DLSS Super Resolution and DLSS Frame Generation in both eyes,** where the game has them.
 - **Separate game-fix releases.** Each fix includes the Engine version it needs. These packages are not included in this StereoShutter ZIP; Manager downloads and installs them separately.
-- **The Witcher 3 (DirectX 12)** is the first supported Engine title. **Marvel’s Guardians of the Galaxy** is next, and **Star Wars Outlaws** is in development. Game-fix availability and updates are announced separately.
+- **[Cyberpunk 2077](CYBERPUNK_2077.md)** supports Steam and GOG. Start the game in 2D once, save your settings and quit. Select **Add 3D** in the Manager, then choose the output and resolution per eye in **Configure 3D**. [Guía en español](CYBERPUNK_2077_ES.md)
+- **The Witcher 3**, **Marvel’s Guardians of the Galaxy** and **Cyberpunk 2077** are available free in the Manager without an account. **Star Wars Outlaws** is in development.
 - **Public fixes are free to download without an account.** Check the Manager catalogue for the current release and the instructions for your edition of the game.
 - **3D outputs:** shutter glasses through StereoShutter (NVIDIA 3D Vision, and Samsung SSG-5100GB (experimental)), native Leia SR, side-by-side and top-bottom (half or full) for 3D TVs and projectors, anaglyph, interlaced, checkerboard and Katanga.
 
@@ -611,9 +614,9 @@ Replace StereoShutter_host.dll in that game's folder too (StereoShutter_host32.d
 **A large bright sky or sand flickers on my OLED, even without the glasses.**
 With HDR output and the black refresh between the eyes, try `[Output] hdr_bfi_limit = scene` in that game's StereoShutter.ini ([HDR](#hdr-input-and-output)). Turning off the monitor's dynamic brightness boost helps too.
 
-**Why does the public package say 0.18.111.221 and the executable report 0.18.111.220?**
+**Why does the public package say 0.18.111.228 and the executable report 0.18.111.220?**
 
-The public release notes identify the standalone ZIP as 0.18.111.221 and its presenter as RC20 (0.18.111.220). Check the ZIP’s SHA-256 against the [release](https://github.com/murdavs/StereoShutter/releases/latest) to identify the distribution.
+The public release notes identify the standalone ZIP as 0.18.111.228 and its presenter as RC20 (0.18.111.220). Check the ZIP’s SHA-256 against the [release](https://github.com/murdavs/StereoShutter/releases/latest) to identify the distribution.
 
 **The Samsung glasses do not start.**
 Check that the TP-Link UB500 is connected with TP-Link's own driver, that no other StereoShutter is running, that the monitor is an OLED at 240 or 360 Hz, and that the glasses are on and close to the adapter: a short press of their button once the picture is ready, about two seconds the first time. For a geo-11 game, use the x86 or x64 host DLL from the same package as the presenter. If the adapter is left without its driver, open `StereoShutter.exe --settings` and press **Recuperar USB** (recover USB).
@@ -647,7 +650,7 @@ See the third-party notices for [StereoShutter](../StereoShutter_THIRD_PARTY.txt
 
 | | English | Español |
 |---|---|---|
-| **StereoShutter RC20 Public** | [Manual (PDF)](StereoShutter_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Manual_ES.pdf) |
+| **StereoShutter Standalone** | [Manual (PDF)](StereoShutter_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Manual_ES.pdf) |
 | **StereoShutter Player 1.0.4** | [Manual (PDF)](StereoShutter_Player_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Player_Manual_ES.pdf) |
 | **StereoShutter Photos 1.0.3** | [Manual (PDF)](StereoShutter_Photos_Manual_EN.pdf) | [Manual (PDF)](StereoShutter_Photos_Manual_ES.pdf) |
 | **StereoShutter Manager** (separate download) | [How to use it](#stereoshutter-manager) · full user guide in its download (`docs\USER_GUIDE.md`) | Capítulo 14 del manual de StereoShutter · guía completa (en inglés) en su descarga |

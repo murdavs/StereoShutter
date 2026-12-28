@@ -1,5 +1,9 @@
 # What's new in StereoShutter
 
+## Manager 0.1.170
+
+- You can now play Cyberpunk 2077 in 3D for free without an account. You can choose the resolution per eye and adjust frame generation in the Manager.
+
 ## Manager 0.1.169.2
 
 - Fixed issues installing 3D in Cyberpunk 2077 and starting some DirectX 11 games.
