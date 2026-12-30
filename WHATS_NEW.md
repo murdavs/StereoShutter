@@ -1,5 +1,10 @@
 # What's new in StereoShutter
 
+## Manager 0.1.171
+
+- In Cyberpunk 2077, we improved Samsung Odyssey 3D compatibility and added Frame Generation settings, plus picture and HDR brightness controls for 3D glasses.
+- When you play with NVIDIA glasses, the Manager detects if stereoscopic 3D is enabled in the driver and offers to turn it off to avoid conflicts.
+
 ## Manager 0.1.170
 
 - You can now play Cyberpunk 2077 in 3D for free without an account. You can choose the resolution per eye and adjust frame generation in the Manager.

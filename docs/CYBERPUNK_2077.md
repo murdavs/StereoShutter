@@ -1,8 +1,8 @@
 # Cyberpunk 2077 2.51 · Free 3D for Steam and GOG
 
-[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.170/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
+[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
 
-**3D 1.0.0** · Install the free 3D fix in StereoShutter Manager. You need your own copy of the game on Steam or GOG.
+**3D 1.0.2** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
 
 **Native stereo 3D by CD PROJEKT RED**
 
@@ -10,17 +10,19 @@
 
 ## What's new
 
-- The 3D fix is now free for the Steam and GOG editions of Cyberpunk 2077. No StereoShutter account is required.
-- Depth changes more smoothly during reloads, close combat and conversations.
-- With DLSS Frame Generation 2× or 3× and a 10-bit image, the hit marker and vehicle targeting brackets better match the distance to the target.
-- Stereo resumes more smoothly when you leave a menu with DLSS Frame Generation 2× or 3×.
+- Supported sights now place the reticle at the target’s depth. Weapons have more volume when aiming.
+- Depth changes more smoothly in close-ups. World markers are steadier with 2× and 3× Frame Generation.
+- Contact shadows improve with ray tracing off. HDR brightness is steadier with shutter glasses.
+- Added support for ReShade, RenoDX and the RTSS overlay, including readings from MSI Afterburner.
 
 ## Playing from the Manager
 
-1. You need a copy of the game and an up-to-date StereoShutter Manager. If this is your first time, open Cyberpunk in 2D, apply your settings in the main menu and quit. Keep Steam open if you use it.
+1. If you haven’t saved your settings yet, open Cyberpunk 2077 in 2D from your store. Apply your settings in the main menu and quit. You don’t need to start a new game. If you use Steam, keep it open.
 2. With the game closed, select **Add 3D** or **Update 3D** on the game page. Under **Configure 3D**, choose your output. The default is **SBS** (side by side). For shutter glasses, select **StereoShutter**, your display and your glasses profile. Disable G-SYNC for that display and check the HDR setting if you use HDR.
 3. At **100%**, each eye gets the resolution of your primary display. For better performance, try **75%** or **50%** when available. Choose your DLSS mode separately in the game.
-4. Save and select **Launch game**. The Manager enables native 3D for the session. Keep it enabled. If depth looks reversed, press **Ctrl + Alt + F9** once.
+4. Save and select **Launch game**. The Manager enables native 3D for the session and switches it off when you exit. If depth looks reversed, press **Ctrl + Alt + F9** once.
+
+After changing Ray Tracing or Path Tracing, save your settings, quit the game and relaunch it from the Manager. The game selects reflection and shadow corrections at startup.
 
 To remove the fix, close the game and select **Uninstall 3D** on its page.
 
@@ -35,9 +37,11 @@ Under **Settings → Graphics → Basic**, the Manager temporarily disables thes
 
 ## DLSS and Frame Generation
 
-If AMD FSR Frame Generation is on, the Manager offers **Turn off and play** or, on a compatible NVIDIA GPU with HAGS active, **Use DLSS and play**. It saves your choice and starts the game in 3D without changing upscaling. **Cancel** leaves your settings unchanged.
+With the game closed, open **Configure 3D** in the Manager. You can turn Frame Generation off or choose **NVIDIA DLSS 2×** or **NVIDIA DLSS 3×** when available. This choice leaves upscaling unchanged.
 
-Under **Settings → Graphics → Frame Generation**, select **Off** or **NVIDIA DLSS**. Apply changes, quit and relaunch from the Manager. AMD FSR Frame Generation is not supported in 3D yet. You can keep your upscaling method. For DLSS Frame Generation, enable hardware-accelerated GPU scheduling (HAGS) in Windows and restart your PC if you change this setting.
+If you prefer to set it in the game, launch in 2D and open **Settings → Graphics → Frame Generation**. Select **Off** or **NVIDIA DLSS**, apply your settings, quit and relaunch from the Manager. For DLSS Frame Generation, enable hardware-accelerated GPU scheduling (HAGS) in Windows and restart your PC if you change this setting.
+
+AMD FSR Frame Generation is not supported in 3D yet. If AMD FSR Frame Generation is on, the Manager offers **Turn off and play** or, on a compatible NVIDIA GPU with HAGS active, **Use DLSS and play**. It saves your choice and starts the game in 3D without changing upscaling. **Cancel** leaves your settings unchanged.
 
 - **Off** prioritises input response.
 - **2×** adds one frame between real frames. Start here for shutter glasses at 60 cycles if you can sustain at least 30 rendered FPS.
@@ -45,6 +49,14 @@ Under **Settings → Graphics → Frame Generation**, select **Off** or **NVIDIA
 - **DLSS Balanced** is a good starting point. Try **Performance** if you need more FPS with Path Tracing, or **Quality** if you have headroom. Ray Tracing and Path Tracing do not require 3×. If objects leave trails when you turn, try disabling Ray Reconstruction.
 
 The RTX 4090 supports 2× natively.
+
+## Sights and optional apps
+
+Adaptive aiming works automatically with supported optics. Aim at a nearby surface and then at a distant object. The central mark follows the target’s depth while the sight housing stays in place. If depth information is briefly unavailable, the mark holds its last setting. Some special optics retain their original behavior.
+
+With shutter glasses, start RTSS before launching the game to see your graphs. If you use MSI Afterburner, select the readings you want to show in its Monitoring tab. Adjust the position, size and layout in RTSS. Direct SBS keeps the standard RTSS overlay.
+
+ReShade and RenoDX are optional and installed separately. Local integration was tested with the 64-bit add-on build of ReShade 6.9.0. If another compatible loader already starts ReShade, avoid installing a second copy. The local integration looks for the supported build at **bin/x64/StereoShutterFX/ReShade64.dll**. Keep the DLLs installed by the Manager intact. If performance drops, compare the same scene with ReShade effects turned off.
 
 ## Three camera presets
 
