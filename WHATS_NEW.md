@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.171.1
+
+- Updated the HDR options for Cyberpunk 2077.
+- The Manager preserves manual changes to engine.ini and warns you if the 3D output or resolution changes while you edit these settings.
+- Fixed an issue that prevented Manager settings from being saved after closing Cyberpunk 2077.
+
 ## Manager 0.1.171
 
 - In Cyberpunk 2077, we improved Samsung Odyssey 3D compatibility and added Frame Generation settings, plus picture and HDR brightness controls for 3D glasses.

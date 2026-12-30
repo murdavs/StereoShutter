@@ -1,6 +1,6 @@
 # Cyberpunk 2077 2.51 · Free 3D for Steam and GOG
 
-[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
+[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171.1/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
 
 **3D 1.0.2** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
 
@@ -23,6 +23,10 @@
 4. Save and select **Launch game**. The Manager enables native 3D for the session and switches it off when you exit. If depth looks reversed, press **Ctrl + Alt + F9** once.
 
 After changing Ray Tracing or Path Tracing, save your settings, quit the game and relaunch it from the Manager. The game selects reflection and shadow corrections at startup.
+
+In Manager 0.1.171.1 you can save the brightness for your glasses even when HDR is off. Enable **Advanced options** to see the other picture settings.
+
+If **Add 3D** recognises an installed fix, you can link it again without changing your game files. If it lists occupied paths, check which mod uses those files and back it up before disabling it.
 
 To remove the fix, close the game and select **Uninstall 3D** on its page.
 

@@ -1,11 +1,17 @@
-# StereoShutter Manager 0.1.171
+# StereoShutter Manager 0.1.171.1
 
-[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
+[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171.1/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.171.1
+
+- Updated the HDR options for Cyberpunk 2077.
+- The Manager preserves manual changes to engine.ini and warns you if the 3D output or resolution changes while you edit these settings.
+- Fixed an issue that prevented Manager settings from being saved after closing Cyberpunk 2077.
 
 ## What changed in 0.1.171
 
