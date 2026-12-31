@@ -1,8 +1,8 @@
 # Cyberpunk 2077 2.51 · 3D gratuito para Steam y GOG
 
-[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171.1/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
+[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.172/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
 
-**3D 1.0.2** · Instala la versión estable gratuita desde StereoShutter Manager 0.1.171 o posterior. Necesitas tu propia copia del juego en Steam o GOG. Puedes jugar sin cuenta de StereoShutter.
+**3D 1.0.3** · Instala la versión estable gratuita desde StereoShutter Manager 0.1.171 o posterior. Necesitas tu propia copia del juego en Steam o GOG. Puedes jugar sin cuenta de StereoShutter.
 
 **3D nativo de CD PROJEKT RED**
 
@@ -10,10 +10,10 @@
 
 ## Novedades
 
-- En las miras compatibles, el punto de mira se ajusta a la distancia del objetivo. El arma gana relieve al apuntar.
-- La profundidad cambia de forma más suave en primeros planos. Los iconos del mundo se ven más estables con generación de fotogramas 2× y 3×.
-- Mejoran las sombras de contacto sin trazado de rayos y la estabilidad del brillo en HDR con gafas.
-- Se añade compatibilidad con ReShade, RenoDX y la información en pantalla de RTSS, incluido el panel de MSI Afterburner.
+- Ahora puedes acercar o alejar el arma al apuntar sin cambiar su posición en reposo.
+- Las manos ocupan menos pantalla al bloquear con la katana y al apuntar con miras abiertas.
+- El arma se distingue mejor del salpicadero. Los indicadores de impacto, las marcas del escáner y la mira del vehículo siguen mejor la profundidad del objetivo.
+- Se reduce la separación entre las dos imágenes al acercarte mucho a un personaje o sujetarlo por detrás.
 
 ## Jugar desde el Manager
 
@@ -64,13 +64,15 @@ ReShade y RenoDX son opcionales y se instalan por separado. La integración loca
 
 ## Tres perfiles de cámara
 
+En el Manager 0.1.172, abre **Configurar 3D → Cámara y HUD** y elige un perfil. En el apartado de apuntado, **Convergencia** acerca o aleja el arma mientras apuntas. Cada perfil guarda su propio valor.
+
 Con el juego cerrado puedes editarlos en **Cámara y HUD**. En partida, mantén **Ctrl + F2** para ver los ajustes. Pulsa el **botón Guía de Xbox** o **Ctrl + F7** para cambiar de perfil. Si otra aplicación captura Guía, usa el teclado.
 
-Los valores iniciales indican **profundidad y convergencia** relativas a cada cámara. Las actualizaciones conservan tus perfiles.
+La primera instalación incluye el perfil **A pie** ya ajustado. Al actualizar se conservan tus ajustes guardados.
 
-1. **On foot · A pie** para explorar y apuntar. Escena 334 % y 29 %. Arma 800 % y 600 %.
-2. **Exterior** para conducir en tercera persona. Escena 400 % y 150 %. Arma 600 % y 450 %.
-3. **Cabin · Cabina** para leer el salpicadero y mirar al exterior. Escena 55 % y 500 %. Arma 400 % y 300 %.
+1. **On foot · A pie** para explorar y apuntar.
+2. **Exterior** para conducir en tercera persona.
+3. **Cabin · Cabina** para leer el salpicadero y mirar al exterior.
 
 **Ctrl + Mayús + F7** alterna el cambio automático al conducir. Al salir del vehículo recuperas el perfil que usabas a pie. Para fijar uno, desactiva el cambio automático y selecciónalo manualmente.
 
@@ -78,8 +80,9 @@ Los valores iniciales indican **profundidad y convergencia** relativas a cada c�
 
 Los cambios se guardan automáticamente en cada perfil. El cambio automático al conducir es común a los tres. Cambiar de perfil conserva la salida 3D, DLSS y la generación de fotogramas.
 
-- **Escena** · Ctrl + F3 / F4 ajusta la profundidad. Ctrl + F5 / F6 cambia la convergencia. Ctrl + ← / → aleja o acerca la escena.
-- **Arma** · Añade Mayús a esos tres atajos para ajustar solo el arma.
-- **Apuntado** · Ctrl + ↓ / ↑ ajusta cuánta profundidad conserva la escena al apuntar (70 % inicial). Ctrl + Av Pág / Re Pág ajusta el relieve del arma al apuntar (400 % inicial).
-- **Diálogos** · Ctrl + Mayús + Av Pág / Re Pág ajusta la corrección de primeros planos. Empieza al 100 %. Cero la desactiva.
-- **Interfaz** · Ctrl + Mayús + ↓ / ↑ aleja o acerca el HUD. Empieza en +60. Cero sitúa su posición base en la pantalla. Ctrl + Mayús + H alterna el ajuste adaptativo, activado de inicio.
+- **Escena** · Ctrl + F3 / F4 ajusta la profundidad (25–600 %). Ctrl + F5 / F6 cambia la convergencia (25–750 %). Ctrl + ← / → aleja o acerca la escena (−150 a +150).
+- **Arma en reposo** · Añade Mayús a esos tres atajos para ajustar la profundidad (25–1200 %), la convergencia (10–900 %) o la posición del arma (−124 a +150).
+- **Profundidad al apuntar** · Ctrl + ↓ / ↑ ajusta cuánta profundidad conserva la escena (5–100 %). Ctrl + Av Pág / Re Pág ajusta el relieve del arma (100–800 %).
+- **Convergencia del arma al apuntar** · **Ctrl + Supr** aleja el arma y **Ctrl + Insert** la acerca (−100 a +500, de dos en dos). Cero deja el ajuste neutro. También puedes usarlo al bloquear con la katana si el relieve al apuntar supera el 100 %. El recorrido depende de la mira y es menor en cabina. Si ves **Locked** con una mira de gran aumento, el ajuste se guarda pero no se aplica a esa mira.
+- **Diálogos y primeros planos** · Ctrl + Mayús + Av Pág / Re Pág ajusta la intensidad de la corrección (0–100 %). Cero la desactiva.
+- **Interfaz** · Ctrl + Mayús + ↓ / ↑ aleja o acerca el HUD (−100 a +150). Cero sitúa su posición base en la pantalla. Ctrl + Mayús + H alterna el ajuste adaptativo, activado de inicio.

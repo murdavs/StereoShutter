@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.172 — 2026-12-31
+
+- You can now choose any patch version available to you in the catalogue, including an earlier one.
+- We improved Samsung 3D output, weapon settings and screen resolution restoration after exiting Cyberpunk 2077.
+- We fixed errors when updating and recovering 3D patch installations.
+
 ## Manager 0.1.171.1 — 2026-12-30
 
 - Updated the HDR options for Cyberpunk 2077.

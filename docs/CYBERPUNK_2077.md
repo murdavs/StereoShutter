@@ -1,8 +1,8 @@
 # Cyberpunk 2077 2.51 · Free 3D for Steam and GOG
 
-[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171.1/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
+[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.172/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
 
-**3D 1.0.2** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
+**3D 1.0.3** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
 
 **Native stereo 3D by CD PROJEKT RED**
 
@@ -10,10 +10,10 @@
 
 ## What's new
 
-- Supported sights now place the reticle at the target’s depth. Weapons have more volume when aiming.
-- Depth changes more smoothly in close-ups. World markers are steadier with 2× and 3× Frame Generation.
-- Contact shadows improve with ray tracing off. HDR brightness is steadier with shutter glasses.
-- Added support for ReShade, RenoDX and the RTSS overlay, including readings from MSI Afterburner.
+- You can now move the weapon closer or farther away while aiming without changing its resting position.
+- Your hands take up less of the screen when blocking with a katana or using iron sights.
+- The weapon stands out more clearly from the dashboard. Hit indicators, scanner markers and vehicle reticles track the target’s depth more closely.
+- There is less separation between the two images when you move up close to a character or grab someone from behind.
 
 ## Playing from the Manager
 
@@ -64,13 +64,15 @@ ReShade and RenoDX are optional and installed separately. Local integration was 
 
 ## Three camera presets
 
+In Manager 0.1.172, open **Configure 3D → Camera and HUD** and select a preset. Under aiming, **Convergence** moves the weapon closer or farther away while you aim. Each preset saves its own value.
+
 With the game closed, edit the presets under **Camera and HUD**. In the game, hold **Ctrl + F2** to view your settings. Press **Xbox Guide** or **Ctrl + F7** to cycle through presets. If another app intercepts Guide, use the keyboard shortcut.
 
-Each pair of percentages gives **depth and convergence**, in that order. These are starting values relative to each camera. Updates preserve your saved presets.
+A fresh install comes with the **On foot** preset already tuned. Updates keep your saved settings.
 
-1. **On foot** for exploring and aiming. Scene 334% and 29%. Weapon 800% and 600%.
-2. **Exterior** for third-person driving. Scene 400% and 150%. Weapon 600% and 450%.
-3. **Cabin** for reading the dashboard and looking out of the vehicle. Scene 55% and 500%. Weapon 400% and 300%.
+1. **On foot** for exploring and aiming.
+2. **Exterior** for third-person driving.
+3. **Cabin** for reading the dashboard and looking out of the vehicle.
 
 **Ctrl + Shift + F7** toggles automatic vehicle switching. Leaving the vehicle restores the preset you used on foot. To lock a preset, turn off automatic switching and select it manually.
 
@@ -78,8 +80,9 @@ Each pair of percentages gives **depth and convergence**, in that order. These a
 
 Each preset saves your changes automatically. Automatic vehicle switching is shared across all three. Switching presets keeps your 3D output, DLSS and Frame Generation settings.
 
-- **Scene** · Ctrl + F3 / F4 adjusts depth. Ctrl + F5 / F6 adjusts convergence. Ctrl + ← / → moves the scene farther away or closer.
-- **Weapon** · Add Shift to those three shortcuts to adjust the weapon separately.
-- **Aiming** · Ctrl + ↓ / ↑ adjusts the amount of scene depth retained while aiming (initially 70%). Ctrl + Page Down / Page Up adjusts weapon depth while aiming (initially 400%).
-- **Dialogue** · Ctrl + Shift + Page Down / Page Up adjusts close-up correction. It starts at 100%. Zero turns it off.
-- **Interface** · Ctrl + Shift + ↓ / ↑ moves the HUD farther away or closer. It starts at +60. Zero sets the base HUD at screen depth. Ctrl + Shift + H toggles adaptive HUD positioning, initially enabled.
+- **Scene** · Ctrl + F3 / F4 adjusts depth (25–600%). Ctrl + F5 / F6 adjusts convergence (25–750%). Ctrl + ← / → moves the scene farther away or closer (−150 to +150).
+- **Weapon at rest** · Add Shift to those three shortcuts to adjust weapon depth (25–1200%), convergence (10–900%) or position (−124 to +150).
+- **Depth while aiming** · Ctrl + ↓ / ↑ adjusts how much scene depth you keep (5–100%). Ctrl + Page Down / Page Up adjusts weapon depth (100–800%).
+- **Weapon convergence while aiming** · **Ctrl + Delete** moves the weapon farther away and **Ctrl + Insert** brings it closer (−100 to +500 in steps of two). Zero is neutral. This also works when blocking with a katana if weapon depth while aiming is above 100%. The available range depends on the sight and is more limited inside a vehicle. If a high-powered scope shows **Locked**, your setting is saved but does not apply to that scope.
+- **Dialogue and close-ups** · Ctrl + Shift + Page Down / Page Up adjusts the strength of the correction (0–100%). Zero turns it off.
+- **Interface** · Ctrl + Shift + ↓ / ↑ moves the HUD farther away or closer (−100 to +150). Zero sets the base HUD at screen depth. Ctrl + Shift + H toggles adaptive HUD positioning, initially enabled.

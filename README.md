@@ -6,7 +6,7 @@
 
 **Geometric 3D games, 3D films, Blu-ray 3D and 3D photos.<br>NVIDIA 3D Vision and supported Samsung TV glasses (experimental), OLED with HDR, LightBoost and NVIDIA Surround.**
 
-[![Manager](https://img.shields.io/badge/Manager-0.1.171.1-2ea44f)](MANAGER_RELEASE_NOTES.md)
+[![Manager](https://img.shields.io/badge/Manager-0.1.172-2ea44f)](MANAGER_RELEASE_NOTES.md)
 [![StereoShutter](https://img.shields.io/badge/StereoShutter-0.18.111.228-2ea44f)](RELEASE_NOTES.md)
 [![Player](https://img.shields.io/badge/Player-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-player)
 [![Photos](https://img.shields.io/badge/Photos-1.0.4-2ea44f)](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-photos)
@@ -20,7 +20,7 @@
 ![3D Vision](https://img.shields.io/badge/3D%20Vision-LightBoost%20%C2%B7%20Surround-76B900)
 ![Licence](https://img.shields.io/badge/licence-freeware-31363B)
 
-### [⬇️ Download StereoShutter Manager 0.1.171.1](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.171.1/StereoShutterManager.zip)
+### [⬇️ Download StereoShutter Manager 0.1.172](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.172/StereoShutterManager.zip)
 
 **Recommended:** find your games, install compatible 3D fixes and configure your display from one free application.
 
@@ -34,7 +34,7 @@
 
 **Choose Standalone** for manual integration or to run **Player 1.0.4** and **Photos 1.0.4** directly. It includes the Public presenter, both geo-11 hosts, glasses setup, LightBoost and Surround tools, Feedback and the illustrated manuals. The package version is **0.18.111.228**. Its game executable reports **RC20 (0.18.111.220)**.
 
-**New in the Manager** · Updated the HDR options for Cyberpunk 2077. The Manager preserves manual changes to engine.ini and warns you if the 3D output or resolution changes while you edit these settings. Fixed an issue that prevented Manager settings from being saved after closing Cyberpunk 2077. **Steri (beta)** is available to members on the **Beta tier and above**.
+**New in the Manager** · You can now choose any patch version available to you in the catalogue, including an earlier one. We improved Samsung 3D output, weapon settings and screen resolution restoration after exiting Cyberpunk 2077. We fixed errors when updating and recovering 3D patch installations. **Steri (beta)** is available to members on the **Beta tier and above**.
 
 **Standalone Public** · With shutter glasses, the new default timing helps keep 60 or 90 stereo pairs per second when a frame arrives late, reducing drops to 30 or 45.
 
@@ -78,7 +78,7 @@ do not mix files from different application versions.
 **Free features need no subscription.** Public fixes, general glasses configuration, Player and Photos
 can be used without signing in. An account is used for eligible early-access content and member features.
 
-[Manager 0.1.171.1 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
+[Manager 0.1.172 notes](MANAGER_RELEASE_NOTES.md) · [Detailed Manager workflow](docs/STEREOSHUTTER_GUIDE.md#stereoshutter-manager)
 
 ### Your library, across stores
 
