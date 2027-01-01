@@ -1,5 +1,11 @@
 # Changes
 
+## Manager 0.1.173 — 2027-01-01
+
+- We fixed LightBoost activation in Cyberpunk 2077 and added alerts for 3D Vision monitors.
+- We improved Samsung glasses synchronization and fixed refresh rate selection on OLED displays.
+- You can now include a reply email address when submitting a diagnostic report.
+
 ## Manager 0.1.172 — 2026-12-31
 
 - You can now choose any patch version available to you in the catalogue, including an earlier one.

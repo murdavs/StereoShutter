@@ -1,11 +1,17 @@
-# StereoShutter Manager 0.1.172
+# StereoShutter Manager 0.1.173
 
-[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.172/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
+[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.173/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.173
+
+- We fixed LightBoost activation in Cyberpunk 2077 and added alerts for 3D Vision monitors.
+- We improved Samsung glasses synchronization and fixed refresh rate selection on OLED displays.
+- You can now include a reply email address when submitting a diagnostic report.
 
 ## What changed in 0.1.172
 
