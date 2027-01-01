@@ -1,6 +1,6 @@
 # Cyberpunk 2077 2.51 · 3D gratuito para Steam y GOG
 
-[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.173/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
+[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
 
 **3D 1.0.3** · Instala la versión estable gratuita desde StereoShutter Manager 0.1.171 o posterior. Necesitas tu propia copia del juego en Steam o GOG. Puedes jugar sin cuenta de StereoShutter.
 
@@ -64,7 +64,7 @@ ReShade y RenoDX son opcionales y se instalan por separado. La integración loca
 
 ## Tres perfiles de cámara
 
-En el Manager 0.1.173, abre **Configurar 3D → Cámara y HUD** y elige un perfil. En el apartado de apuntado, **Convergencia** acerca o aleja el arma mientras apuntas. Cada perfil guarda su propio valor.
+En el Manager 0.1.174, abre **Configurar 3D → Cámara y HUD** y elige un perfil. En el apartado de apuntado, **Convergencia** acerca o aleja el arma mientras apuntas. Cada perfil guarda su propio valor.
 
 Con el juego cerrado puedes editarlos en **Cámara y HUD**. En partida, mantén **Ctrl + F2** para ver los ajustes. Pulsa el **botón Guía de Xbox** o **Ctrl + F7** para cambiar de perfil. Si otra aplicación captura Guía, usa el teclado.
 

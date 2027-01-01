@@ -21,7 +21,7 @@
 
 [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [Changelog](../CHANGELOG.md) · [Discord community](https://discord.gg/J6dgWXhAPy) — optional help and discussion; no Discord account is needed to download.
 
-**StereoShutter Manager 0.1.173 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.173/StereoShutterManager.zip) · [Project overview](../README.md)
+**StereoShutter Manager 0.1.174 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [Project overview](../README.md)
 
 [Highlights](#highlights) · [🧩 Manager](#stereoshutter-manager) · [🎮 Games](#games) · [⚠️ Multiplayer safety](#multiplayer-and-anti-cheat) · [Quick start](#quick-start) · [📺 Samsung glasses](#samsung-ssg-5100gb-glasses) · [Tools](#the-tools) · [🎬 Player](#stereoshutter-player) · [📷 Photos](#stereoshutter-photos) · [📸 3D photos of games](#3d-photos-of-games) · [Monitors](#monitors) · [Display modes](#display-modes) · [Stability](#game-pacing-and-automatic-stability) · [HDR](#hdr-input-and-output) · [Reporting a problem](#reporting-a-problem) · [FAQ](#faq) · [Credits](#acknowledgements) · [📖 Manuals](#documentation-and-licence)
 
@@ -140,7 +140,7 @@ Step by step: the NVIDIA and Windows settings, setting up the glasses, games wit
 
 When something goes wrong, **StereoShutter_Feedback** records one game session into a single file of at most 5 MB, ready to send by e-mail.
 
-The Manager ZIP includes StereoShutter Public 0.18.111.231 and the English and Spanish PDF manuals for 0.18.111.230.
+The Manager ZIP includes StereoShutter Public 0.18.111.232 and the English and Spanish PDF manuals for 0.18.111.230.
 
 [StereoShutter standalone manual (EN)](StereoShutter_Manual_EN.pdf) · [Manual de StereoShutter (ES)](StereoShutter_Manual_ES.pdf)
 
@@ -159,7 +159,7 @@ The Manager ZIP includes StereoShutter Public 0.18.111.231 and the English and S
 
 ## StereoShutter Manager
 
-**StereoShutter Manager 0.1.173** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
+**StereoShutter Manager 0.1.174** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
 
 - 🔎 **It finds your installed games** and shows which ones have a 3D fix: community **geo-11 fixes published on HelixMod**, with each author's instructions and credits, and **StereoShutter Engine fixes** for supported DirectX 9 and DirectX 12 games.
 - 📦 **It installs, updates and removes a fix,** and keeps a copy of what it changes, so that the game can go back to how it was.

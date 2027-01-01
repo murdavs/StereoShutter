@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.174
+
+- We improved LightBoost brightness during play and how the monitor settings are restored when you exit.
+- We fixed display detection and saving in Glasses and added a warning when G-SYNC interferes with 3D Vision.
+- We reduced the Manager’s GPU usage when starting Cyberpunk 2077 and prevented warnings about brief usage spikes.
+
 ## Manager 0.1.173
 
 - We fixed LightBoost activation in Cyberpunk 2077 and added alerts for 3D Vision monitors.

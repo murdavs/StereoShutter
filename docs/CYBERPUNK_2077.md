@@ -1,6 +1,6 @@
 # Cyberpunk 2077 2.51 · Free 3D for Steam and GOG
 
-[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.173/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
+[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
 
 **3D 1.0.3** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
 
@@ -64,7 +64,7 @@ ReShade and RenoDX are optional and installed separately. Local integration was 
 
 ## Three camera presets
 
-In Manager 0.1.173, open **Configure 3D → Camera and HUD** and select a preset. Under aiming, **Convergence** moves the weapon closer or farther away while you aim. Each preset saves its own value.
+In Manager 0.1.174, open **Configure 3D → Camera and HUD** and select a preset. Under aiming, **Convergence** moves the weapon closer or farther away while you aim. Each preset saves its own value.
 
 With the game closed, edit the presets under **Camera and HUD**. In the game, hold **Ctrl + F2** to view your settings. Press **Xbox Guide** or **Ctrl + F7** to cycle through presets. If another app intercepts Guide, use the keyboard shortcut.
 
