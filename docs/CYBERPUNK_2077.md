@@ -1,6 +1,6 @@
 # Cyberpunk 2077 2.51 · Free 3D for Steam and GOG
 
-[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
+[Download StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.175/StereoShutterManager.zip) · [Español](CYBERPUNK_2077_ES.md)
 
 **3D 1.0.3** · Install the free stable 3D fix in StereoShutter Manager 0.1.171 or later. You need your own copy of the game on Steam or GOG. No StereoShutter account is required.
 
@@ -64,7 +64,7 @@ ReShade and RenoDX are optional and installed separately. Local integration was 
 
 ## Three camera presets
 
-In Manager 0.1.174, open **Configure 3D → Camera and HUD** and select a preset. Under aiming, **Convergence** moves the weapon closer or farther away while you aim. Each preset saves its own value.
+In Manager 0.1.175, open **Configure 3D → Camera and HUD** and select a preset. Under aiming, **Convergence** moves the weapon closer or farther away while you aim. Each preset saves its own value.
 
 With the game closed, edit the presets under **Camera and HUD**. In the game, hold **Ctrl + F2** to view your settings. Press **Xbox Guide** or **Ctrl + F7** to cycle through presets. If another app intercepts Guide, use the keyboard shortcut.
 
@@ -86,3 +86,7 @@ Each preset saves your changes automatically. Automatic vehicle switching is sha
 - **Weapon convergence while aiming** · **Ctrl + Delete** moves the weapon farther away and **Ctrl + Insert** brings it closer (−100 to +500 in steps of two). Zero is neutral. This also works when blocking with a katana if weapon depth while aiming is above 100%. The available range depends on the sight and is more limited inside a vehicle. If a high-powered scope shows **Locked**, your setting is saved but does not apply to that scope.
 - **Dialogue and close-ups** · Ctrl + Shift + Page Down / Page Up adjusts the strength of the correction (0–100%). Zero turns it off.
 - **Interface** · Ctrl + Shift + ↓ / ↑ moves the HUD farther away or closer (−100 to +150). Zero sets the base HUD at screen depth. Ctrl + Shift + H toggles adaptive HUD positioning, initially enabled.
+
+## Report a problem with shutter glasses
+
+With the game closed, open the game report in the Manager and select **Check next launch**. Start the game from the Manager. Press **Ctrl+Alt+F1** when you see flicker. Exit the game normally and leave the Manager open until StereoShutter closes. Choose **Show file** and review the local ZIP before sharing it directly with support. A **Previous ZIP (not attached)** belongs to an earlier session.

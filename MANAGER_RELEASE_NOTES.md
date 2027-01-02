@@ -1,11 +1,17 @@
-# StereoShutter Manager 0.1.174
+# StereoShutter Manager 0.1.175
 
-[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
+[Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.175/StereoShutterManager.zip) · [Release assets](https://github.com/murdavs/StereoShutter/releases/latest)
 
 Manager is a free Windows 10/11 x64 application for finding installed games, managing compatible
 stereoscopic fixes, configuring supported 3D outputs and opening StereoShutter Player and Photos.
 The portable ZIP includes the public RC20 glasses setup tool and the English and Spanish manuals.
 Game components update separately. For a compatible game, open **Components and updates** on its page to check for updates.
+
+## What changed in 0.1.175
+
+- With NVIDIA 3D Vision, we improved how LightBoost turns on and off and fixed the eye order in Cyberpunk 2077.
+- We fixed access to NVIDIA glasses calibration on compatible TVs and clarified USB emitter messages.
+- We improved Cyberpunk 2077 diagnostic reports for all glasses. StereoShutter now checks GPU usage by other apps only at startup.
 
 ## What changed in 0.1.174
 

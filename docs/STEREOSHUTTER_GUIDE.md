@@ -21,7 +21,7 @@
 
 [Release details](https://github.com/murdavs/StereoShutter/releases/latest) · [Changelog](../CHANGELOG.md) · [Discord community](https://discord.gg/J6dgWXhAPy) — optional help and discussion; no Discord account is needed to download.
 
-**StereoShutter Manager 0.1.174 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [Project overview](../README.md)
+**StereoShutter Manager 0.1.175 is available in its own ZIP.** It finds games, installs compatible fixes and configures supported 3D outputs. [Download Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.175/StereoShutterManager.zip) · [Project overview](../README.md)
 
 [Highlights](#highlights) · [🧩 Manager](#stereoshutter-manager) · [🎮 Games](#games) · [⚠️ Multiplayer safety](#multiplayer-and-anti-cheat) · [Quick start](#quick-start) · [📺 Samsung glasses](#samsung-ssg-5100gb-glasses) · [Tools](#the-tools) · [🎬 Player](#stereoshutter-player) · [📷 Photos](#stereoshutter-photos) · [📸 3D photos of games](#3d-photos-of-games) · [Monitors](#monitors) · [Display modes](#display-modes) · [Stability](#game-pacing-and-automatic-stability) · [HDR](#hdr-input-and-output) · [Reporting a problem](#reporting-a-problem) · [FAQ](#faq) · [Credits](#acknowledgements) · [📖 Manuals](#documentation-and-licence)
 
@@ -52,7 +52,7 @@ StereoShutter, the Player and Photos each come with an **illustrated manual in E
 - ☀️ **Bright-area limit for OLED monitors** with HDR and the black refresh: large very bright areas no longer make the monitor's own brightness limiter flicker (**Ctrl+Alt+End**, **Ctrl+Alt+Home**). [More](#hdr-input-and-output)
 - 📸 **3D photos of games:** **Ctrl+Alt+P** saves the game's picture as a side-by-side JPG, an HDR JPEG XR or a red-cyan anaglyph. [More](#3d-photos-of-games)
 - 🎮 **32-bit games:** DirectX 11 games of 32 bits work with geo-11 too, through the new **StereoShutter_host32.dll**; the geo-11 setup chooses the right DLL, and sets up fixes made for 3DMigoto Loader.
-- 🖥️ **More refresh rates:** 300 Hz at 75 cycles a second, 371–555 Hz (480 Hz at 80 cycles), and 3D Vision monitors at a refresh rate their NVIDIA table does not have, from 198 Hz.
+- 🖥️ **More refresh rates:** 300 Hz at 75 cycles a second, 371–555 Hz (480 Hz at 80 cycles), and 3D Vision monitors at a refresh rate their NVIDIA table does not have, from 198 to 555 Hz.
 - 🎬 **Player 1.0.4** plays a video again after its end; **StereoShutter_Feedback** prepares the file even when the game did not open.
 - 🔐 **Update the host DLLs too:** Use the x86 or x64 host DLL from the same package as the presenter when manually updating a geo-11 installation.
 
@@ -140,7 +140,7 @@ Step by step: the NVIDIA and Windows settings, setting up the glasses, games wit
 
 When something goes wrong, **StereoShutter_Feedback** records one game session into a single file of at most 5 MB, ready to send by e-mail.
 
-The Manager ZIP includes StereoShutter Public 0.18.111.232 and the English and Spanish PDF manuals for 0.18.111.230.
+The Manager ZIP includes StereoShutter Public 0.18.111.233 and the English and Spanish PDF manuals for 0.18.111.230.
 
 [StereoShutter standalone manual (EN)](StereoShutter_Manual_EN.pdf) · [Manual de StereoShutter (ES)](StereoShutter_Manual_ES.pdf)
 
@@ -159,7 +159,7 @@ The Manager ZIP includes StereoShutter Public 0.18.111.232 and the English and S
 
 ## StereoShutter Manager
 
-**StereoShutter Manager 0.1.174** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
+**StereoShutter Manager 0.1.175** is supplied in its own ZIP alongside the standalone StereoShutter ZIP. It brings games, compatible fixes and glasses together, and downloads components when requested. Game fixes remain separate downloads. Use the workflow below or [Quick start](#quick-start) for manual installation.
 
 - 🔎 **It finds your installed games** and shows which ones have a 3D fix: community **geo-11 fixes published on HelixMod**, with each author's instructions and credits, and **StereoShutter Engine fixes** for supported DirectX 9 and DirectX 12 games.
 - 📦 **It installs, updates and removes a fix,** and keeps a copy of what it changes, so that the game can go back to how it was.
@@ -178,6 +178,24 @@ The Manager ZIP includes StereoShutter Public 0.18.111.232 and the English and S
 4. Save the output with **Use for this game only** or **Set as default for all games**. The default applies to compatible games and preserves individual output choices. Select **Start game** when the guide shows the game is ready.
 5. For a managed game, open **Library → your game → 3D components → Update in this game** when a compatible StereoShutter update is offered. **Update all fixes** in the Library updates installed fixes that have a newer version. The Manager also checks for its own application updates.
 6. For video and photos, open **Photos & video** in the Manager. For troubleshooting in a game, open its Library page and choose **Troubleshoot a problem**.
+
+On a compatible TV below 240 Hz in one-refresh-per-eye mode (99–185 Hz),
+StereoShutter does not insert black frames. If the TV is not using black
+frame insertion (BFI), you may see double images (ghosting). The Manager
+cannot read the TV’s BFI setting. The reminder in **Glasses** is informational.
+You can still save your settings, calibrate the glasses and play.
+
+### NVIDIA emitter in the Manager
+
+Connect the external USB emitter. If Windows reports **code 10**, the
+NVIDIA driver is installed but the emitter did not start. Unplug the
+emitter, reconnect it and select **Check USB again**. If the guide offers
+**Check USB driver**, review the status before deciding whether to make a change.
+
+For maintenance, open **Glasses → Show advanced options → NVIDIA emitter driver**.
+Use **Repair NVIDIA driver** if the problem persists and the Manager offers
+that action. **Reinstall NVIDIA driver** is optional when the driver is
+already working. You can keep your calibration.
 
 The Manager's full user guide and its privacy notes are included in its separate download (`docs\USER_GUIDE.md`, `PRIVACY.txt`). ⚠️ Read [Multiplayer and anti-cheat](#multiplayer-and-anti-cheat) before installing a fix.
 
@@ -226,7 +244,7 @@ Check the publisher's current rules and ask for explicit confirmation if support
 
 - Windows 10 or 11, 64-bit, an NVIDIA graphics card ([which one](#which-graphics-card)), NVIDIA 3D Vision glasses and their USB emitter. Some 3D Vision monitors have the emitter built in, and its signal comes through the video cable, not through USB. StereoShutter cannot use that emitter: with those monitors, the separate USB emitter is needed.
 - NVIDIA's emitter USB driver installed: Device Manager shows **NVIDIA Stereoscopic 3D USB controller**. The driver is available from [NVIDIA](https://www.nvidia.com/en-us/drivers/nv3dvisionusb/390_41/nv3dvisionusb-dch-driver/) and is not part of the download.
-- A compatible PC monitor that meets the [panel-response and strobing requirements](#monitors), with a supported [display mode](#display-modes) selected in Windows before starting.
+- A compatible TV or monitor that meets the [panel-response and strobing requirements](#monitors), with a supported [display mode](#display-modes) selected in Windows before starting.
 - For games, install the game's **geo-11 fix from [HelixMod](https://helixmod.blogspot.com/search/label/geo-11) first**, following its instructions and required game version and DirectX/API mode. See [Games](#games). For films and photos, see the [Player](#stereoshutter-player) and [Photos](#stereoshutter-photos); no game fix is needed.
 - **With Samsung SSG-5100GB glasses** the NVIDIA emitter and its driver are not needed: see [Samsung SSG-5100GB glasses](#samsung-ssg-5100gb-glasses).
 
@@ -436,8 +454,8 @@ The matrix separates **practical tests** from **expected results**. Cells marked
 |---|---|---|---|---|---|
 | **360 Hz · black refreshes between eyes** | **60** as supplied; **90** optional | ✅ Clean **(tested)** | ⚠️ Mild ghosting | ⚠️ Visible ghosting | ❌ Heavy ghosting |
 | **240 Hz · black refreshes between eyes** | **60** | ✅ Clean | ✅ Clean | ⚠️ Visible ghosting | ❌ Heavy ghosting |
-| **100–185 Hz · monitor strobing enabled** (e.g. ULMB / ELMB / DyAc) | Half the refresh rate | ✅ Clean **(tested at 180 Hz)** | ✅ Clean | ⚠️ Depends on strobing | ⚠️ Depends on strobing |
-| **100–185 Hz · no monitor strobing** | Half the refresh rate | ❌ Heavy ghosting **(tested)** | ❌ Heavy ghosting | ❌ Heavy ghosting | ❌ Heavy ghosting |
+| **99–185 Hz · monitor strobing enabled** (e.g. ULMB / ELMB / DyAc) | Half the refresh rate | ✅ Clean **(tested at 180 Hz)** | ✅ Clean | ⚠️ Depends on strobing | ⚠️ Depends on strobing |
+| **99–185 Hz · no monitor strobing** | Half the refresh rate | ❌ Heavy ghosting **(tested)** | ❌ Heavy ghosting | ❌ Heavy ghosting | ❌ Heavy ghosting |
 | **NVIDIA 3D Vision · LightBoost**, in a recognized mode | Half the refresh rate | — | ✅ Clean **(tested)** | — | — |
 
 **Key:** ✅ Clean or nearly clean 3D. ⚠️ Works with ghosting; its extent depends on the panel and, where noted, the monitor's strobing. ❌ Not recommended because of heavy ghosting. A ❌ result describes picture quality; it does not mean that StereoShutter refuses to start at that refresh rate.
@@ -448,23 +466,29 @@ At **360 Hz**, one black refresh lasts approximately **2.8 ms**; at **240 Hz**, 
 
 The response-time columns refer to **real pixel response**, preferably measured independently. An advertised **“1 ms” grey-to-grey** figure, often obtained with aggressive overdrive, does not establish how quickly the panel completes a transition to full black and back. Those transitions can take longer.
 
-At **100–185 Hz**, StereoShutter presents one refresh per eye without inserting the black refresh used at higher rates. The monitor's **own strobing must be enabled** for the clean results in the strobing row; the no-strobing row shows why even a fast OLED can produce heavy ghosting in that mode. NVIDIA 3D Vision monitors use **LightBoost**, with NVIDIA's timing in recognized modes.
+At **99–185 Hz**, StereoShutter presents one refresh per eye without inserting the black refresh used at higher rates. The monitor's **own strobing must be enabled** for the clean results in the strobing row; the no-strobing row shows why even a fast OLED can produce heavy ghosting in that mode. NVIDIA 3D Vision monitors use **LightBoost**, with NVIDIA's timing in recognized modes.
 
 ### Display modes
 
 **StereoShutter chooses the presentation mode from the monitor and the refresh rate selected in Windows. It never changes the refresh rate.** Select the required Windows mode before starting. The table is for NVIDIA 3D Vision glasses.
 
+On a compatible TV or display outside NVIDIA’s timing table, use **99–185 Hz** or **198–555 Hz**.
+For example, 120 Hz gives 60 stereo cycles per second with one refresh per eye.
+Enable the display’s own strobing in the lower range to reduce ghosting.
+A certified monitor using a listed resolution and refresh rate uses its own NVIDIA timing instead.
+For a TV that synchronizes its own glasses, use the TV’s matching 3D mode.
+
 | Mode | Windows refresh rate | Presentation | Stereo cycles/s | Practical testing |
 |---|---|---|---|---|
 | **NVIDIA 3D Vision** | Only **refresh-rate and resolution combinations listed in NVIDIA's timing table**, for example 120 or 144 Hz | One refresh per eye, with **LightBoost** | **Half** the refresh rate: 120 Hz → **60** | **Tested at 120 Hz**, including **NVIDIA Surround** |
 | **One refresh per eye** | **99–185 Hz**, including 100, 120, 144, 165 and 180 Hz | The monitor's own strobing, such as **ULMB / ELMB**, separates the eyes; without it, ghosting remains | **Half** the refresh rate: 144 Hz → **72**; 180 Hz → **90** | **Tested at 180 Hz on OLED with its own strobing** |
-| **NVIDIA 3D Vision outside its table** | **198 Hz or more**, at a refresh rate NVIDIA's table does not have (for example 240 Hz) | Black refreshes, as on other monitors, **without LightBoost** | As on other monitors: 240 Hz → **60** | Not yet tried |
+| **NVIDIA 3D Vision outside its table** | **198–555 Hz**, at a refresh rate NVIDIA's table does not have (for example 240 Hz) | Black refreshes, as on other monitors, **without LightBoost** | As on other monitors: 240 Hz → **60** | Not yet tried |
 | **Two refreshes per eye** | **198–370 Hz**, including 200, 240, 280, 300 and 360 Hz | **Image · Black** for each eye | **One quarter** of the refresh rate: 240 Hz → **60**; 300 Hz → **75**; 360 Hz → **90** | **Tested at 360 Hz on OLED** |
 | **Three refreshes per eye — default at 360–370 Hz** | **360–370 Hz** | **Image · Image · Black** for each eye | **One sixth** of the refresh rate: 360 Hz → **60** | **Tested at 360 Hz on OLED** |
 | **Three refreshes per eye — always at 371–555 Hz** | **371–555 Hz**, including 380, 480 and 540 Hz | **Image · Image · Black** for each eye | **One sixth** of the refresh rate: 380 Hz → **63**; 480 Hz → **80**; 540 Hz → **90** | Not yet tried |
 | **Unsupported refresh rates** | **Below 99 Hz, 186–197 Hz or above 555 Hz** | The glasses do not start | — | — |
 
-At **360–370 Hz**, three refreshes per eye are the default; below 360 Hz StereoShutter uses two (300 Hz → 75 cycles). To choose two at 360 Hz, open **Per-game settings → Glasses cycles**, or set `refreshes_per_eye = 2` in the `[BFI]` section of StereoShutter.ini. The [360 Hz comparison below](#360-hz-60-or-90-cycles) shows both sequences and their trade-off.
+At **360–370 Hz**, three refreshes per eye are the default; from 198 to 359 Hz StereoShutter uses two (300 Hz → 75 cycles). To choose two at 360 Hz, open **Per-game settings → Glasses cycles**, or set `refreshes_per_eye = 2` in the `[BFI]` section of StereoShutter.ini. The [360 Hz comparison below](#360-hz-60-or-90-cycles) shows both sequences and their trade-off.
 
 **With Samsung SSG-5100GB glasses** the modes are an OLED monitor at **240 Hz** (two refreshes per eye) or **360 Hz** (three), both at 60 cycles a second: see [Samsung SSG-5100GB glasses](#samsung-ssg-5100gb-glasses).
 
@@ -496,7 +520,7 @@ In 3D the game draws each frame for both eyes, so it asks more of the graphics c
 | 3440×1440 | RTX 4070 Ti Super, 5070 Ti or better | RTX 4090\*, 5090 |
 | 3840×2160 | RTX 4090, 5090 | — |
 
-- 60 cycles: compatible monitors at 120, 240 and 360 Hz (as supplied). 90 cycles: at 180 Hz, or at 360 Hz when chosen. At 144, 165, 300 and 480 Hz (72, 82.5, 75 and 80 cycles), in between. At 100–185 Hz, follow the [strobing and panel guidance](#monitors); refresh rate alone does not ensure a clean picture.
+- 60 cycles: compatible monitors at 120, 240 and 360 Hz (as supplied). 90 cycles: at 180 Hz, or at 360 Hz when chosen. At 144, 165, 300 and 480 Hz (72, 82.5, 75 and 80 cycles), in between. At 99–185 Hz, follow the [strobing and panel guidance](#monitors); refresh rate alone does not ensure a clean picture.
 - A somewhat smaller card also works with lower settings; the newest, heaviest games can need more. At 3840×2160, no card gives 90 cycles with room to spare.
 - \* With the RTX 4090, most games hold 90; some dip in their heaviest scenes.
 - Tested with an RTX 4090; the other cards are estimated from published benchmarks. Films and photos need much less.
@@ -573,6 +597,12 @@ In geo-11 games, the geo-11 setup turns geo-11's own exclusive full screen off i
 ## Reporting a problem
 
 **Managed installation.** Open **Library → your game → Troubleshoot a problem** and follow the instructions for that game and output. Reproduce the problem, close the game and review the report before sharing. Send full diagnostic reports privately.
+
+For **Cyberpunk 2077 with shutter glasses**, select **Check next launch**
+in the game report. Start the game from the Manager and use **Ctrl+Alt+F1**
+to mark a flicker. Keep the Manager open until the game and StereoShutter
+close. Choose **Show file** to review the local ZIP before sharing it.
+A ZIP marked **Previous ZIP (not attached)** belongs to an earlier session.
 
 **Standalone installation.** **StereoShutter_Feedback** in the game folder can record the next session:
 

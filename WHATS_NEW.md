@@ -1,5 +1,11 @@
 # What's new in StereoShutter
 
+## Manager 0.1.175
+
+- With NVIDIA 3D Vision, we improved how LightBoost turns on and off and fixed the eye order in Cyberpunk 2077.
+- We fixed access to NVIDIA glasses calibration on compatible TVs and clarified USB emitter messages.
+- We improved Cyberpunk 2077 diagnostic reports for all glasses. StereoShutter now checks GPU usage by other apps only at startup.
+
 ## Manager 0.1.174
 
 - We improved LightBoost brightness during play and how the monitor settings are restored when you exit.

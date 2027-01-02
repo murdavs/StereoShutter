@@ -1,6 +1,6 @@
 # Cyberpunk 2077 2.51 · 3D gratuito para Steam y GOG
 
-[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.174/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
+[Descargar StereoShutter Manager](https://github.com/murdavs/StereoShutter/releases/download/manager-v0.1.175/StereoShutterManager.zip) · [English](CYBERPUNK_2077.md)
 
 **3D 1.0.3** · Instala la versión estable gratuita desde StereoShutter Manager 0.1.171 o posterior. Necesitas tu propia copia del juego en Steam o GOG. Puedes jugar sin cuenta de StereoShutter.
 
@@ -64,7 +64,7 @@ ReShade y RenoDX son opcionales y se instalan por separado. La integración loca
 
 ## Tres perfiles de cámara
 
-En el Manager 0.1.174, abre **Configurar 3D → Cámara y HUD** y elige un perfil. En el apartado de apuntado, **Convergencia** acerca o aleja el arma mientras apuntas. Cada perfil guarda su propio valor.
+En el Manager 0.1.175, abre **Configurar 3D → Cámara y HUD** y elige un perfil. En el apartado de apuntado, **Convergencia** acerca o aleja el arma mientras apuntas. Cada perfil guarda su propio valor.
 
 Con el juego cerrado puedes editarlos en **Cámara y HUD**. En partida, mantén **Ctrl + F2** para ver los ajustes. Pulsa el **botón Guía de Xbox** o **Ctrl + F7** para cambiar de perfil. Si otra aplicación captura Guía, usa el teclado.
 
@@ -86,3 +86,7 @@ Los cambios se guardan automáticamente en cada perfil. El cambio automático al
 - **Convergencia del arma al apuntar** · **Ctrl + Supr** aleja el arma y **Ctrl + Insert** la acerca (−100 a +500, de dos en dos). Cero deja el ajuste neutro. También puedes usarlo al bloquear con la katana si el relieve al apuntar supera el 100 %. El recorrido depende de la mira y es menor en cabina. Si ves **Locked** con una mira de gran aumento, el ajuste se guarda pero no se aplica a esa mira.
 - **Diálogos y primeros planos** · Ctrl + Mayús + Av Pág / Re Pág ajusta la intensidad de la corrección (0–100 %). Cero la desactiva.
 - **Interfaz** · Ctrl + Mayús + ↓ / ↑ aleja o acerca el HUD (−100 a +150). Cero sitúa su posición base en la pantalla. Ctrl + Mayús + H alterna el ajuste adaptativo, activado de inicio.
+
+## Informar de un problema con gafas activas
+
+Con el juego cerrado, abre el informe del juego en el Manager y pulsa **Diagnosticar el próximo inicio**. Inicia el juego desde el Manager. Si ves un parpadeo, pulsa **Ctrl+Alt+F1**. Sal del juego normalmente y deja el Manager abierto hasta que se cierre StereoShutter. Pulsa **Ver archivo** y revisa el ZIP local antes de compartirlo en privado. Si aparece un ZIP anterior, pertenece a otra sesión y queda fuera del informe nuevo.
